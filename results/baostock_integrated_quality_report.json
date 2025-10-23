@@ -1,0 +1,64 @@
+{
+  "total_stocks": 5,
+  "baostock_enhanced_indicators": {
+    "Age企业年龄": {
+      "non_zero_count": 5,
+      "non_zero_rate": 100.0,
+      "mean": 9.8,
+      "std": 13.57203
+    },
+    "Soe企业产权属性": {
+      "non_zero_count": 0,
+      "non_zero_rate": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "Roa盈利能力": {
+      "non_zero_count": 5,
+      "non_zero_rate": 100.0,
+      "mean": 0.06,
+      "std": 0.0
+    },
+    "Growth成长性": {
+      "non_zero_count": 5,
+      "non_zero_rate": 100.0,
+      "mean": 0.092,
+      "std": 0.055857
+    }
+  },
+  "data_quality_stats": {
+    "Age企业年龄": {
+      "non_zero_rate": 100.0
+    },
+    "LnTI收入规模": {
+      "non_zero_rate": 100.0
+    },
+    "LnTA资产规模": {
+      "non_zero_rate": 100.0
+    },
+    "Lev资产负债率": {
+      "non_zero_rate": 100.0
+    },
+    "Soe企业产权属性": {
+      "non_zero_rate": 0.0
+    },
+    "CashFlow自由现金流": {
+      "non_zero_rate": 0.0
+    },
+    "First第一大股东比例": {
+      "non_zero_rate": 100.0
+    },
+    "Roa盈利能力": {
+      "non_zero_rate": 100.0
+    },
+    "Growth成长性": {
+      "non_zero_rate": 100.0
+    },
+    "Indratio独立董事占比": {
+      "non_zero_rate": 100.0
+    },
+    "DigiInno数字技术创新": {
+      "non_zero_rate": 0.0
+    }
+  }
+}

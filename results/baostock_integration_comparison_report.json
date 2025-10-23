@@ -1,0 +1,56 @@
+{
+  "analysis_date": "2025-10-14 21:44:33",
+  "original_data_count": 5,
+  "integrated_data_count": 5,
+  "baostock_improvements": {
+    "Age企业年龄": {
+      "original_non_zero_rate": 100.0,
+      "integrated_non_zero_rate": 100.0,
+      "improvement": 0.0,
+      "original_mean": 19.0,
+      "integrated_mean": 9.8,
+      "original_std": 5.477225575051661,
+      "integrated_std": 13.572030061858838
+    },
+    "Roa盈利能力": {
+      "original_non_zero_rate": 100.0,
+      "integrated_non_zero_rate": 100.0,
+      "improvement": 0.0,
+      "original_mean": 0.06,
+      "integrated_mean": 0.06,
+      "original_std": 0.0,
+      "integrated_std": 0.0
+    },
+    "Growth成长性": {
+      "original_non_zero_rate": 100.0,
+      "integrated_non_zero_rate": 100.0,
+      "improvement": 0.0,
+      "original_mean": 0.11400000000000002,
+      "integrated_mean": 0.092,
+      "original_std": 0.10830512453249845,
+      "integrated_std": 0.055856960175075764
+    },
+    "LnTA资产规模": {
+      "original_non_zero_rate": 100.0,
+      "integrated_non_zero_rate": 100.0,
+      "improvement": 0.0,
+      "original_mean": 34.05776,
+      "integrated_mean": 24.25491354455874,
+      "original_std": 1.587736666768139,
+      "integrated_std": 1.2835194594424866
+    }
+  },
+  "summary": {
+    "total_indicators_analyzed": 4,
+    "improved_indicators": [],
+    "improved_count": 0,
+    "maintained_indicators": [
+      "Age企业年龄",
+      "Roa盈利能力",
+      "Growth成长性",
+      "LnTA资产规模"
+    ],
+    "maintained_count": 4,
+    "improvement_rate": 0.0
+  }
+}

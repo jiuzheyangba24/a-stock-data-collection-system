@@ -1,0 +1,65 @@
+{
+  "LnTA资产规模": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  },
+  "Lev资产负债率": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  },
+  "Soe企业产权属性": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 0,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 0.0
+  },
+  "CashFlow自由现金流": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 60,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 0.6060606060606061
+  },
+  "First第一大股东比例": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  },
+  "Roa盈利能力": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 82,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 0.8282828282828283
+  },
+  "DigiInno数字技术创新": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  },
+  "Growth成长性": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  },
+  "Indratio独立董事占比": {
+    "total_count": 99,
+    "valid_count": 99,
+    "non_zero_count": 99,
+    "valid_ratio": 1.0,
+    "non_zero_ratio": 1.0
+  }
+}

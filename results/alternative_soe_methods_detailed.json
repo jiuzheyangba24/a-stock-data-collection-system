@@ -1,0 +1,286 @@
+[
+  {
+    "stock_code": "000001",
+    "company_name": "平安银行",
+    "final_score": 0.7,
+    "final_classification": "state_owned",
+    "final_confidence": "high",
+    "method_results": {
+      "method_1": {
+        "company_name": "平安银行",
+        "soe_probability": 0.0,
+        "classification": "private",
+        "evidence": [
+          "包含民营企业关键词: 平安"
+        ],
+        "confidence": "high"
+      },
+      "method_2": {
+        "source": "eastmoney_detailed",
+        "stock_code": "000001",
+        "controller_info": [],
+        "raw_data": "{\"jbzl\":{\"gsmc\":\"平安银行股份有限公司\",\"ywmc\":\"Ping An Bank Co., Ltd.\",\"cym\":\"深发展A-\\u003eS深发展A-\\u003e深发展A\",\"agdm\":\"000001\",\"agjc\":\"平安银行\",\"bgdm\":\"--\",\"bgjc\":\"--\",\"hgdm\":\"--\",\"hgjc\":\"--\",\"zqlb\":\"深交所主板A股\",\"sshy\":\"银行\",\"ssjys\":\"深圳证券交易所\",\"sszjhhy\":\"金融业-货币金融服务\",\"zjl\":\"冀光恒\",\"frdb\":\"谢永林\",\"dm\":\"周强\",\"dsz\":\"谢永林\",\"zqswdb\":\"吕旭光\",\"dlds\":\"陈甦,杨军,艾春荣,刘峰,吴志攀,潘敏\",\"lxdh\":\"0755-82080387\",\"dzxx\":\"PAB_db@pingan.com.cn\",\"cz\":\"0755-82080386\",\"gswz\":\"bank.pingan.com\",\"bgdz\":\"中国广东省深圳市深南东路5047号,中国广东省深圳市福田区益田路5023号平安金融中心B座\",\"zcdz\":\"中华",
+        "success": false
+      },
+      "method_3": {
+        "source": "sina_f10",
+        "stock_code": "000001",
+        "shareholders": [
+          "深圳市投资管理公司报告期末所持未上市流通股份中含国家股125,390,017股，法人股6,315,668股。",
+          "[2002.06.30中报摘要]\r\n深圳市投资管理公司报告期末所持未上市流通股份中含国家股125,390,017股，法人股6,315,668股，上市流通股份30,303,202股。"
+        ],
+        "success": true
+      },
+      "method_4": {
+        "source": "cninfo_disclosure",
+        "stock_code": "000001",
+        "announcements_count": 0,
+        "recent_announcements": [],
+        "success": false
+      },
+      "method_5": {
+        "source": "industry_classification",
+        "stock_code": "000001",
+        "company_name": "平安银行",
+        "industry_hints": [
+          "国有主导行业: banking (关键词: 银行)"
+        ],
+        "soe_likelihood": 0.7,
+        "confidence": "medium"
+      }
+    },
+    "summary": {
+      "successful_methods": 1,
+      "total_methods": 5,
+      "primary_evidence": [
+        "包含民营企业关键词: 平安"
+      ]
+    }
+  },
+  {
+    "stock_code": "000002",
+    "company_name": "万科A",
+    "final_score": 0.6,
+    "final_classification": "likely_state_owned",
+    "final_confidence": "medium",
+    "method_results": {
+      "method_1": {
+        "company_name": "万科A",
+        "soe_probability": 0,
+        "classification": "likely_private",
+        "evidence": [],
+        "confidence": "low"
+      },
+      "method_2": {
+        "source": "eastmoney_detailed",
+        "stock_code": "000002",
+        "controller_info": [],
+        "raw_data": "{\"jbzl\":{\"gsmc\":\"万科企业股份有限公司\",\"ywmc\":\"CHINA VANKE CO., LTD.\",\"cym\":\"深万科A-\\u003e万科A-\\u003eG万科A\",\"agdm\":\"000002\",\"agjc\":\"万科A\",\"bgdm\":\"200002\",\"bgjc\":\"--\",\"hgdm\":\"02202\",\"hgjc\":\"万科企业\",\"zqlb\":\"深交所主板A股\",\"sshy\":\"房地产\",\"ssjys\":\"深圳证券交易所\",\"sszjhhy\":\"房地产业-房地产业\",\"zjl\":\"--\",\"frdb\":\"黄力平\",\"dm\":\"田钧\",\"dsz\":\"黄力平\",\"zqswdb\":\"吉江华\",\"dlds\":\"沈向洋(Shum Heung Yeung Harry),林明彦,张懿宸,廖子彬\",\"lxdh\":\"0755-25606666\",\"dzxx\":\"IR@vanke.com\",\"cz\":\"0755-25531696\",\"gswz\":\"www.vanke.com\",\"bgdz\":\"中国广东省深圳市福田区梅林路63号万科大厦\",\"zcdz\":\"中国深圳市盐田区大梅沙环",
+        "success": false
+      },
+      "method_3": {
+        "source": "sina_f10",
+        "stock_code": "000002",
+        "shareholders": [
+          "国有股：52,750,318股\r\n法人股：25,325,431股",
+          "持有本公司5％以上股份的股东为深圳经济特区发展(集团)公司,报告期内股份增加163,380股,是由于购入公司法人股所致。截止2000年6月30日,其所持股份的32,646,676股冻结。"
+        ],
+        "success": true
+      },
+      "method_4": {
+        "source": "cninfo_disclosure",
+        "stock_code": "000002",
+        "announcements_count": 0,
+        "recent_announcements": [],
+        "success": false
+      },
+      "method_5": {
+        "source": "industry_classification",
+        "stock_code": "000002",
+        "company_name": "万科A",
+        "industry_hints": [],
+        "soe_likelihood": 0.5,
+        "confidence": "low"
+      }
+    },
+    "summary": {
+      "successful_methods": 1,
+      "total_methods": 5,
+      "primary_evidence": []
+    }
+  },
+  {
+    "stock_code": "600036",
+    "company_name": "招商银行",
+    "final_score": 0.7,
+    "final_classification": "state_owned",
+    "final_confidence": "high",
+    "method_results": {
+      "method_1": {
+        "company_name": "招商银行",
+        "soe_probability": 0,
+        "classification": "likely_private",
+        "evidence": [],
+        "confidence": "low"
+      },
+      "method_2": {
+        "source": "eastmoney_detailed",
+        "stock_code": "600036",
+        "controller_info": [],
+        "raw_data": "{\"jbzl\":{\"gsmc\":\"招商银行股份有限公司\",\"ywmc\":\"China Merchants Bank Co., Ltd.\",\"cym\":\"招商银行-\\u003eG招行\",\"agdm\":\"600036\",\"agjc\":\"招商银行\",\"bgdm\":\"--\",\"bgjc\":\"--\",\"hgdm\":\"03968\",\"hgjc\":\"招商银行\",\"zqlb\":\"上交所主板A股\",\"sshy\":\"银行\",\"ssjys\":\"上海证券交易所\",\"sszjhhy\":\"金融业-货币金融服务\",\"zjl\":\"王良\",\"frdb\":\"缪建民\",\"dm\":\"彭家文\",\"dsz\":\"缪建民\",\"zqswdb\":\"夏样芳\",\"dlds\":\"李朝鲜,李健,黄玉山,卢力平,史永东\",\"lxdh\":\"0755-83198888\",\"dzxx\":\"cmb@cmbchina.com\",\"cz\":\"0755-83195555\",\"gswz\":\"www.cmbchina.com\",\"bgdz\":\"广东省深圳市福田区深南大道7088号\",\"zcdz\":\"中国广东省深圳市福田区深南大道7088号\",\"qy\":\"广东\",\"",
+        "success": false
+      },
+      "method_3": {
+        "source": "sina_f10",
+        "stock_code": "600036",
+        "shareholders": [
+          "香港中央结算（代理人）有限公司所持股份为其代理的在香港中央结算（代理人）有限公司交易平台上交易的招商银行H股股东账户的股份总和。",
+          "香港中央结算（代理人）有限公司所持股份为其代理的在香港中央结算（代理人）有限公司交易平台上交易的招商银行H 股股东账户的股份总和。",
+          "广州海运（集团）有限公司自2009年9月25日至2009年10月14日期间，通过上海证券交易所竞价交易系统和大宗交易系统减持本公司无限售条件的A股138,103,403股，占本公司已发行股份总数的0.722%。"
+        ],
+        "success": true
+      },
+      "method_4": {
+        "source": "cninfo_disclosure",
+        "stock_code": "600036",
+        "announcements_count": 0,
+        "recent_announcements": [],
+        "success": false
+      },
+      "method_5": {
+        "source": "industry_classification",
+        "stock_code": "600036",
+        "company_name": "招商银行",
+        "industry_hints": [
+          "国有主导行业: banking (关键词: 银行)"
+        ],
+        "soe_likelihood": 0.7,
+        "confidence": "medium"
+      }
+    },
+    "summary": {
+      "successful_methods": 1,
+      "total_methods": 5,
+      "primary_evidence": []
+    }
+  },
+  {
+    "stock_code": "601398",
+    "company_name": "工商银行",
+    "final_score": 0.8481481481481481,
+    "final_classification": "state_owned",
+    "final_confidence": "high",
+    "method_results": {
+      "method_1": {
+        "company_name": "工商银行",
+        "soe_probability": 0.9,
+        "classification": "state_owned",
+        "evidence": [
+          "匹配major_banks关键词: 工商银行"
+        ],
+        "confidence": "high"
+      },
+      "method_2": {
+        "source": "eastmoney_detailed",
+        "stock_code": "601398",
+        "controller_info": [],
+        "raw_data": "{\"jbzl\":{\"gsmc\":\"中国工商银行股份有限公司\",\"ywmc\":\"Industrial And Commercial Bank Of China Limited\",\"cym\":\"--\",\"agdm\":\"601398\",\"agjc\":\"工商银行\",\"bgdm\":\"--\",\"bgjc\":\"--\",\"hgdm\":\"01398\",\"hgjc\":\"工商银行\",\"zqlb\":\"上交所主板A股\",\"sshy\":\"银行\",\"ssjys\":\"上海证券交易所\",\"sszjhhy\":\"金融业-货币金融服务\",\"zjl\":\"刘珺\",\"frdb\":\"廖林\",\"dm\":\"段红涛\",\"dsz\":\"廖林\",\"zqswdb\":\"--\",\"dlds\":\"陈德霖,Herbert Walter(赫伯特·沃特),莫里·洪恩,李伟平,陈关亭\",\"lxdh\":\"010-66108608\",\"dzxx\":\"ir@icbc.com.cn\",\"cz\":\"010-66018522\",\"gswz\":\"www.icbc.com.cn,www.icbc-ltd.com\",\"bgdz\":\"中国北京市西城区复兴门内大街55号\",\"zcd",
+        "success": false
+      },
+      "method_3": {
+        "source": "sina_f10",
+        "stock_code": "601398",
+        "shareholders": [],
+        "success": false
+      },
+      "method_4": {
+        "source": "cninfo_disclosure",
+        "stock_code": "601398",
+        "announcements_count": 0,
+        "recent_announcements": [],
+        "success": false
+      },
+      "method_5": {
+        "source": "industry_classification",
+        "stock_code": "601398",
+        "company_name": "工商银行",
+        "industry_hints": [
+          "国有主导行业: banking (关键词: 银行)"
+        ],
+        "soe_likelihood": 0.7,
+        "confidence": "medium"
+      }
+    },
+    "summary": {
+      "successful_methods": 0,
+      "total_methods": 5,
+      "primary_evidence": [
+        "匹配major_banks关键词: 工商银行"
+      ]
+    }
+  },
+  {
+    "stock_code": "601857",
+    "company_name": "中国石油",
+    "final_score": 0.7588235294117646,
+    "final_classification": "state_owned",
+    "final_confidence": "high",
+    "method_results": {
+      "method_1": {
+        "company_name": "中国石油",
+        "soe_probability": 0.8,
+        "classification": "state_owned",
+        "evidence": [
+          "匹配central_enterprise关键词: 中国"
+        ],
+        "confidence": "high"
+      },
+      "method_2": {
+        "source": "eastmoney_detailed",
+        "stock_code": "601857",
+        "controller_info": [],
+        "raw_data": "{\"jbzl\":{\"gsmc\":\"中国石油天然气股份有限公司\",\"ywmc\":\"PetroChina Company Limited\",\"cym\":\"--\",\"agdm\":\"601857\",\"agjc\":\"中国石油\",\"bgdm\":\"--\",\"bgjc\":\"--\",\"hgdm\":\"00857\",\"hgjc\":\"中国石油股份\",\"zqlb\":\"上交所主板A股\",\"sshy\":\"石油行业\",\"ssjys\":\"上海证券交易所\",\"sszjhhy\":\"采矿业-石油和天然气开采业\",\"zjl\":\"任立新\",\"frdb\":\"戴厚良\",\"dm\":\"王华\",\"dsz\":\"戴厚良\",\"zqswdb\":\"梁刚\",\"dlds\":\"蒋小明(Jiang, Simon X.),何敬麟(Ho Kevin King Lun),刘晓蕾,阎焱(YAN Andrew Y),张玉新\",\"lxdh\":\"010-59982622\",\"dzxx\":\"ir@petrochina.com.cn\",\"cz\":\"010-62099557\",\"gswz\":\"www.petrochina.com.cn\",\"bgdz\":\"中国北京市东城区东直门",
+        "success": false
+      },
+      "method_3": {
+        "source": "sina_f10",
+        "stock_code": "601857",
+        "shareholders": [
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited持有291,518,000股H股，占本公司股本总额的0.16%,该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited持有291,518,000股H股，该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited 持有291,518,000股H股，占本公司股本总额的0.16%，该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited持有291,518,000股H股，占本公司股本总额的0.16%,该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited持有291,518,000股H股，该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "中国石油集团通过境外全资附属公司Fairy King Investments Limited 持有291,518,000股H股，占本公司股本总额的0.16%，该等股份包含在香港（中央结算）代理人有限公司持有的股份总数中。",
+          "该持股不包括中国石油集团通过境外全资附属公司Fairy King Investments Limited 间接持有的H股股份。",
+          "[2011.05.27公告]\r\n2011年5月25日，中国石油集团通过上海证券交易所交易系统买入方式增持公司股份31,084,703股，约占公司已发行总股份的0.017%。本次增持前中国石油集团直接和间接持有公司的股份数量为157,914,489,259股，约占公司已发行总股份的86.28%，增持后中国石油集团直接和间接持有公司的股份数量为157,945,573,962股，约占公司已发行总股份的86.30%。"
+        ],
+        "success": true
+      },
+      "method_4": {
+        "source": "cninfo_disclosure",
+        "stock_code": "601857",
+        "announcements_count": 0,
+        "recent_announcements": [],
+        "success": false
+      },
+      "method_5": {
+        "source": "industry_classification",
+        "stock_code": "601857",
+        "company_name": "中国石油",
+        "industry_hints": [
+          "国有主导行业: energy (关键词: 石油)"
+        ],
+        "soe_likelihood": 0.7,
+        "confidence": "medium"
+      }
+    },
+    "summary": {
+      "successful_methods": 1,
+      "total_methods": 5,
+      "primary_evidence": [
+        "匹配central_enterprise关键词: 中国"
+      ]
+    }
+  }
+]

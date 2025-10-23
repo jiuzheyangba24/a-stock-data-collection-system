@@ -1,0 +1,1928 @@
+{
+  "summary": {
+    "collection_summary": {
+      "target_count": 500,
+      "attempted_count": 500,
+      "successful_count": 131,
+      "failed_count": 369,
+      "success_rate": 0.262,
+      "processing_time": "1:08:42.698052",
+      "start_time": "2025-10-15T11:08:40.218209",
+      "end_time": "2025-10-15T12:17:22.916261"
+    },
+    "quality_statistics": {
+      "quality_distribution": {
+        "A": 68,
+        "B": 57,
+        "C": 6,
+        "D": 0,
+        "F": 0
+      },
+      "average_validation_score": 0.8997535634920635,
+      "high_quality_ratio": 0.9541984732824428
+    },
+    "industry_distribution": {
+      "金融": 107,
+      "消费": 4,
+      "制造": 6,
+      "科技": 8,
+      "医药": 4,
+      "房地产": 1,
+      "其他": 1
+    },
+    "data_completeness": {
+      "LnTI营业收入规模": {
+        "completeness_rate": 0.9923664122137404,
+        "non_zero_count": 130,
+        "total_count": 131
+      },
+      "Lev资产负债率": {
+        "completeness_rate": 1.0,
+        "non_zero_count": 131,
+        "total_count": 131
+      },
+      "Growth成长性": {
+        "completeness_rate": 1.0,
+        "non_zero_count": 131,
+        "total_count": 131
+      },
+      "Roa资产收益率": {
+        "completeness_rate": 0.0,
+        "non_zero_count": 0,
+        "total_count": 131
+      }
+    }
+  },
+  "failed_stocks": [
+    {
+      "stock_code": "600276",
+      "company_name": "恒瑞医药",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.093067, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.6897766666666666, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "600867",
+      "company_name": "通化东宝",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.029738, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.9008733333333334, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "000013",
+      "company_name": "深圳股票000013",
+      "reason": []
+    },
+    {
+      "stock_code": "000015",
+      "company_name": "深圳股票000015",
+      "reason": []
+    },
+    {
+      "stock_code": "000018",
+      "company_name": "深圳股票000018",
+      "reason": []
+    },
+    {
+      "stock_code": "000022",
+      "company_name": "深圳股票000022",
+      "reason": []
+    },
+    {
+      "stock_code": "000024",
+      "company_name": "深圳股票000024",
+      "reason": []
+    },
+    {
+      "stock_code": "000033",
+      "company_name": "深圳股票000033",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 1.22093, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.7441857142857145, 'severity': 'high'}",
+        "资产负债率 1.221 超出有效范围 [0, 1]",
+        "资产负债率 1.221 过高，可能存在财务风险"
+      ]
+    },
+    {
+      "stock_code": "000038",
+      "company_name": "深圳股票000038",
+      "reason": []
+    },
+    {
+      "stock_code": "000041",
+      "company_name": "深圳股票000041",
+      "reason": []
+    },
+    {
+      "stock_code": "000043",
+      "company_name": "深圳股票000043",
+      "reason": []
+    },
+    {
+      "stock_code": "000044",
+      "company_name": "深圳股票000044",
+      "reason": []
+    },
+    {
+      "stock_code": "000047",
+      "company_name": "深圳股票000047",
+      "reason": []
+    },
+    {
+      "stock_code": "000051",
+      "company_name": "深圳股票000051",
+      "reason": []
+    },
+    {
+      "stock_code": "000052",
+      "company_name": "深圳股票000052",
+      "reason": []
+    },
+    {
+      "stock_code": "000053",
+      "company_name": "深圳股票000053",
+      "reason": []
+    },
+    {
+      "stock_code": "000054",
+      "company_name": "深圳股票000054",
+      "reason": []
+    },
+    {
+      "stock_code": "000057",
+      "company_name": "深圳股票000057",
+      "reason": []
+    },
+    {
+      "stock_code": "000064",
+      "company_name": "深圳股票000064",
+      "reason": []
+    },
+    {
+      "stock_code": "000067",
+      "company_name": "深圳股票000067",
+      "reason": []
+    },
+    {
+      "stock_code": "000071",
+      "company_name": "深圳股票000071",
+      "reason": []
+    },
+    {
+      "stock_code": "000072",
+      "company_name": "深圳股票000072",
+      "reason": []
+    },
+    {
+      "stock_code": "000073",
+      "company_name": "深圳股票000073",
+      "reason": []
+    },
+    {
+      "stock_code": "000074",
+      "company_name": "深圳股票000074",
+      "reason": []
+    },
+    {
+      "stock_code": "000075",
+      "company_name": "深圳股票000075",
+      "reason": []
+    },
+    {
+      "stock_code": "000076",
+      "company_name": "深圳股票000076",
+      "reason": []
+    },
+    {
+      "stock_code": "000077",
+      "company_name": "深圳股票000077",
+      "reason": []
+    },
+    {
+      "stock_code": "000079",
+      "company_name": "深圳股票000079",
+      "reason": []
+    },
+    {
+      "stock_code": "000080",
+      "company_name": "深圳股票000080",
+      "reason": []
+    },
+    {
+      "stock_code": "000081",
+      "company_name": "深圳股票000081",
+      "reason": []
+    },
+    {
+      "stock_code": "000082",
+      "company_name": "深圳股票000082",
+      "reason": []
+    },
+    {
+      "stock_code": "000083",
+      "company_name": "深圳股票000083",
+      "reason": []
+    },
+    {
+      "stock_code": "000084",
+      "company_name": "深圳股票000084",
+      "reason": []
+    },
+    {
+      "stock_code": "000085",
+      "company_name": "深圳股票000085",
+      "reason": []
+    },
+    {
+      "stock_code": "000086",
+      "company_name": "深圳股票000086",
+      "reason": []
+    },
+    {
+      "stock_code": "000087",
+      "company_name": "深圳股票000087",
+      "reason": []
+    },
+    {
+      "stock_code": "000091",
+      "company_name": "深圳股票000091",
+      "reason": []
+    },
+    {
+      "stock_code": "000092",
+      "company_name": "深圳股票000092",
+      "reason": []
+    },
+    {
+      "stock_code": "000093",
+      "company_name": "深圳股票000093",
+      "reason": []
+    },
+    {
+      "stock_code": "000094",
+      "company_name": "深圳股票000094",
+      "reason": []
+    },
+    {
+      "stock_code": "000095",
+      "company_name": "深圳股票000095",
+      "reason": []
+    },
+    {
+      "stock_code": "000096",
+      "company_name": "深圳股票000096",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.054761, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.8174633333333333, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "000097",
+      "company_name": "深圳股票000097",
+      "reason": []
+    },
+    {
+      "stock_code": "000098",
+      "company_name": "深圳股票000098",
+      "reason": []
+    },
+    {
+      "stock_code": "000101",
+      "company_name": "深圳股票000101",
+      "reason": []
+    },
+    {
+      "stock_code": "000102",
+      "company_name": "深圳股票000102",
+      "reason": []
+    },
+    {
+      "stock_code": "000103",
+      "company_name": "深圳股票000103",
+      "reason": []
+    },
+    {
+      "stock_code": "000104",
+      "company_name": "深圳股票000104",
+      "reason": []
+    },
+    {
+      "stock_code": "000105",
+      "company_name": "深圳股票000105",
+      "reason": []
+    },
+    {
+      "stock_code": "000106",
+      "company_name": "深圳股票000106",
+      "reason": []
+    },
+    {
+      "stock_code": "000107",
+      "company_name": "深圳股票000107",
+      "reason": []
+    },
+    {
+      "stock_code": "000108",
+      "company_name": "深圳股票000108",
+      "reason": []
+    },
+    {
+      "stock_code": "000109",
+      "company_name": "深圳股票000109",
+      "reason": []
+    },
+    {
+      "stock_code": "000110",
+      "company_name": "深圳股票000110",
+      "reason": []
+    },
+    {
+      "stock_code": "000111",
+      "company_name": "深圳股票000111",
+      "reason": []
+    },
+    {
+      "stock_code": "000112",
+      "company_name": "深圳股票000112",
+      "reason": []
+    },
+    {
+      "stock_code": "000113",
+      "company_name": "深圳股票000113",
+      "reason": []
+    },
+    {
+      "stock_code": "000114",
+      "company_name": "深圳股票000114",
+      "reason": []
+    },
+    {
+      "stock_code": "000115",
+      "company_name": "深圳股票000115",
+      "reason": []
+    },
+    {
+      "stock_code": "000116",
+      "company_name": "深圳股票000116",
+      "reason": []
+    },
+    {
+      "stock_code": "000117",
+      "company_name": "深圳股票000117",
+      "reason": []
+    },
+    {
+      "stock_code": "000118",
+      "company_name": "深圳股票000118",
+      "reason": []
+    },
+    {
+      "stock_code": "000119",
+      "company_name": "深圳股票000119",
+      "reason": []
+    },
+    {
+      "stock_code": "000120",
+      "company_name": "深圳股票000120",
+      "reason": []
+    },
+    {
+      "stock_code": "000121",
+      "company_name": "深圳股票000121",
+      "reason": []
+    },
+    {
+      "stock_code": "000122",
+      "company_name": "深圳股票000122",
+      "reason": []
+    },
+    {
+      "stock_code": "000123",
+      "company_name": "深圳股票000123",
+      "reason": []
+    },
+    {
+      "stock_code": "000124",
+      "company_name": "深圳股票000124",
+      "reason": []
+    },
+    {
+      "stock_code": "000125",
+      "company_name": "深圳股票000125",
+      "reason": []
+    },
+    {
+      "stock_code": "000126",
+      "company_name": "深圳股票000126",
+      "reason": []
+    },
+    {
+      "stock_code": "000127",
+      "company_name": "深圳股票000127",
+      "reason": []
+    },
+    {
+      "stock_code": "000128",
+      "company_name": "深圳股票000128",
+      "reason": []
+    },
+    {
+      "stock_code": "000129",
+      "company_name": "深圳股票000129",
+      "reason": []
+    },
+    {
+      "stock_code": "000130",
+      "company_name": "深圳股票000130",
+      "reason": []
+    },
+    {
+      "stock_code": "000131",
+      "company_name": "深圳股票000131",
+      "reason": []
+    },
+    {
+      "stock_code": "000132",
+      "company_name": "深圳股票000132",
+      "reason": []
+    },
+    {
+      "stock_code": "000133",
+      "company_name": "深圳股票000133",
+      "reason": []
+    },
+    {
+      "stock_code": "000134",
+      "company_name": "深圳股票000134",
+      "reason": []
+    },
+    {
+      "stock_code": "000135",
+      "company_name": "深圳股票000135",
+      "reason": []
+    },
+    {
+      "stock_code": "000136",
+      "company_name": "深圳股票000136",
+      "reason": []
+    },
+    {
+      "stock_code": "000137",
+      "company_name": "深圳股票000137",
+      "reason": []
+    },
+    {
+      "stock_code": "000138",
+      "company_name": "深圳股票000138",
+      "reason": []
+    },
+    {
+      "stock_code": "000139",
+      "company_name": "深圳股票000139",
+      "reason": []
+    },
+    {
+      "stock_code": "000140",
+      "company_name": "深圳股票000140",
+      "reason": []
+    },
+    {
+      "stock_code": "000141",
+      "company_name": "深圳股票000141",
+      "reason": []
+    },
+    {
+      "stock_code": "000142",
+      "company_name": "深圳股票000142",
+      "reason": []
+    },
+    {
+      "stock_code": "000143",
+      "company_name": "深圳股票000143",
+      "reason": []
+    },
+    {
+      "stock_code": "000144",
+      "company_name": "深圳股票000144",
+      "reason": []
+    },
+    {
+      "stock_code": "000145",
+      "company_name": "深圳股票000145",
+      "reason": []
+    },
+    {
+      "stock_code": "000146",
+      "company_name": "深圳股票000146",
+      "reason": []
+    },
+    {
+      "stock_code": "000147",
+      "company_name": "深圳股票000147",
+      "reason": []
+    },
+    {
+      "stock_code": "000148",
+      "company_name": "深圳股票000148",
+      "reason": []
+    },
+    {
+      "stock_code": "000149",
+      "company_name": "深圳股票000149",
+      "reason": []
+    },
+    {
+      "stock_code": "000150",
+      "company_name": "深圳股票000150",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 1.186659, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.6952271428571428, 'severity': 'high'}",
+        "资产负债率 1.187 超出有效范围 [0, 1]",
+        "资产负债率 1.187 过高，可能存在财务风险"
+      ]
+    },
+    {
+      "stock_code": "000152",
+      "company_name": "深圳股票000152",
+      "reason": []
+    },
+    {
+      "stock_code": "000154",
+      "company_name": "深圳股票000154",
+      "reason": []
+    },
+    {
+      "stock_code": "000160",
+      "company_name": "深圳股票000160",
+      "reason": []
+    },
+    {
+      "stock_code": "000161",
+      "company_name": "深圳股票000161",
+      "reason": []
+    },
+    {
+      "stock_code": "000162",
+      "company_name": "深圳股票000162",
+      "reason": []
+    },
+    {
+      "stock_code": "000163",
+      "company_name": "深圳股票000163",
+      "reason": []
+    },
+    {
+      "stock_code": "000164",
+      "company_name": "深圳股票000164",
+      "reason": []
+    },
+    {
+      "stock_code": "000165",
+      "company_name": "深圳股票000165",
+      "reason": []
+    },
+    {
+      "stock_code": "000167",
+      "company_name": "深圳股票000167",
+      "reason": []
+    },
+    {
+      "stock_code": "000168",
+      "company_name": "深圳股票000168",
+      "reason": []
+    },
+    {
+      "stock_code": "000169",
+      "company_name": "深圳股票000169",
+      "reason": []
+    },
+    {
+      "stock_code": "000170",
+      "company_name": "深圳股票000170",
+      "reason": []
+    },
+    {
+      "stock_code": "000171",
+      "company_name": "深圳股票000171",
+      "reason": []
+    },
+    {
+      "stock_code": "000172",
+      "company_name": "深圳股票000172",
+      "reason": []
+    },
+    {
+      "stock_code": "000173",
+      "company_name": "深圳股票000173",
+      "reason": []
+    },
+    {
+      "stock_code": "000174",
+      "company_name": "深圳股票000174",
+      "reason": []
+    },
+    {
+      "stock_code": "000175",
+      "company_name": "深圳股票000175",
+      "reason": []
+    },
+    {
+      "stock_code": "000176",
+      "company_name": "深圳股票000176",
+      "reason": []
+    },
+    {
+      "stock_code": "000177",
+      "company_name": "深圳股票000177",
+      "reason": []
+    },
+    {
+      "stock_code": "000178",
+      "company_name": "深圳股票000178",
+      "reason": []
+    },
+    {
+      "stock_code": "000179",
+      "company_name": "深圳股票000179",
+      "reason": []
+    },
+    {
+      "stock_code": "000180",
+      "company_name": "深圳股票000180",
+      "reason": []
+    },
+    {
+      "stock_code": "000181",
+      "company_name": "深圳股票000181",
+      "reason": []
+    },
+    {
+      "stock_code": "000182",
+      "company_name": "深圳股票000182",
+      "reason": []
+    },
+    {
+      "stock_code": "000183",
+      "company_name": "深圳股票000183",
+      "reason": []
+    },
+    {
+      "stock_code": "000184",
+      "company_name": "深圳股票000184",
+      "reason": []
+    },
+    {
+      "stock_code": "000185",
+      "company_name": "深圳股票000185",
+      "reason": []
+    },
+    {
+      "stock_code": "000186",
+      "company_name": "深圳股票000186",
+      "reason": []
+    },
+    {
+      "stock_code": "000187",
+      "company_name": "深圳股票000187",
+      "reason": []
+    },
+    {
+      "stock_code": "000188",
+      "company_name": "深圳股票000188",
+      "reason": []
+    },
+    {
+      "stock_code": "000189",
+      "company_name": "深圳股票000189",
+      "reason": []
+    },
+    {
+      "stock_code": "000190",
+      "company_name": "深圳股票000190",
+      "reason": []
+    },
+    {
+      "stock_code": "000191",
+      "company_name": "深圳股票000191",
+      "reason": []
+    },
+    {
+      "stock_code": "000192",
+      "company_name": "深圳股票000192",
+      "reason": []
+    },
+    {
+      "stock_code": "000193",
+      "company_name": "深圳股票000193",
+      "reason": []
+    },
+    {
+      "stock_code": "000194",
+      "company_name": "深圳股票000194",
+      "reason": []
+    },
+    {
+      "stock_code": "000195",
+      "company_name": "深圳股票000195",
+      "reason": []
+    },
+    {
+      "stock_code": "000196",
+      "company_name": "深圳股票000196",
+      "reason": []
+    },
+    {
+      "stock_code": "000197",
+      "company_name": "深圳股票000197",
+      "reason": []
+    },
+    {
+      "stock_code": "000198",
+      "company_name": "深圳股票000198",
+      "reason": []
+    },
+    {
+      "stock_code": "000199",
+      "company_name": "深圳股票000199",
+      "reason": []
+    },
+    {
+      "stock_code": "000200",
+      "company_name": "深圳股票000200",
+      "reason": []
+    },
+    {
+      "stock_code": "000201",
+      "company_name": "深圳股票000201",
+      "reason": []
+    },
+    {
+      "stock_code": "000202",
+      "company_name": "深圳股票000202",
+      "reason": []
+    },
+    {
+      "stock_code": "000203",
+      "company_name": "深圳股票000203",
+      "reason": []
+    },
+    {
+      "stock_code": "000204",
+      "company_name": "深圳股票000204",
+      "reason": []
+    },
+    {
+      "stock_code": "000205",
+      "company_name": "深圳股票000205",
+      "reason": []
+    },
+    {
+      "stock_code": "000206",
+      "company_name": "深圳股票000206",
+      "reason": []
+    },
+    {
+      "stock_code": "000207",
+      "company_name": "深圳股票000207",
+      "reason": []
+    },
+    {
+      "stock_code": "000208",
+      "company_name": "深圳股票000208",
+      "reason": []
+    },
+    {
+      "stock_code": "000209",
+      "company_name": "深圳股票000209",
+      "reason": []
+    },
+    {
+      "stock_code": "000210",
+      "company_name": "深圳股票000210",
+      "reason": []
+    },
+    {
+      "stock_code": "000211",
+      "company_name": "深圳股票000211",
+      "reason": []
+    },
+    {
+      "stock_code": "000212",
+      "company_name": "深圳股票000212",
+      "reason": []
+    },
+    {
+      "stock_code": "000213",
+      "company_name": "深圳股票000213",
+      "reason": []
+    },
+    {
+      "stock_code": "000214",
+      "company_name": "深圳股票000214",
+      "reason": []
+    },
+    {
+      "stock_code": "000215",
+      "company_name": "深圳股票000215",
+      "reason": []
+    },
+    {
+      "stock_code": "000216",
+      "company_name": "深圳股票000216",
+      "reason": []
+    },
+    {
+      "stock_code": "000217",
+      "company_name": "深圳股票000217",
+      "reason": []
+    },
+    {
+      "stock_code": "000218",
+      "company_name": "深圳股票000218",
+      "reason": []
+    },
+    {
+      "stock_code": "000219",
+      "company_name": "深圳股票000219",
+      "reason": []
+    },
+    {
+      "stock_code": "000220",
+      "company_name": "深圳股票000220",
+      "reason": []
+    },
+    {
+      "stock_code": "000221",
+      "company_name": "深圳股票000221",
+      "reason": []
+    },
+    {
+      "stock_code": "000222",
+      "company_name": "深圳股票000222",
+      "reason": []
+    },
+    {
+      "stock_code": "000223",
+      "company_name": "深圳股票000223",
+      "reason": []
+    },
+    {
+      "stock_code": "000224",
+      "company_name": "深圳股票000224",
+      "reason": []
+    },
+    {
+      "stock_code": "000225",
+      "company_name": "深圳股票000225",
+      "reason": []
+    },
+    {
+      "stock_code": "000226",
+      "company_name": "深圳股票000226",
+      "reason": []
+    },
+    {
+      "stock_code": "000227",
+      "company_name": "深圳股票000227",
+      "reason": []
+    },
+    {
+      "stock_code": "000228",
+      "company_name": "深圳股票000228",
+      "reason": []
+    },
+    {
+      "stock_code": "000229",
+      "company_name": "深圳股票000229",
+      "reason": []
+    },
+    {
+      "stock_code": "000230",
+      "company_name": "深圳股票000230",
+      "reason": []
+    },
+    {
+      "stock_code": "000231",
+      "company_name": "深圳股票000231",
+      "reason": []
+    },
+    {
+      "stock_code": "000232",
+      "company_name": "深圳股票000232",
+      "reason": []
+    },
+    {
+      "stock_code": "000233",
+      "company_name": "深圳股票000233",
+      "reason": []
+    },
+    {
+      "stock_code": "000234",
+      "company_name": "深圳股票000234",
+      "reason": []
+    },
+    {
+      "stock_code": "000235",
+      "company_name": "深圳股票000235",
+      "reason": []
+    },
+    {
+      "stock_code": "000236",
+      "company_name": "深圳股票000236",
+      "reason": []
+    },
+    {
+      "stock_code": "000237",
+      "company_name": "深圳股票000237",
+      "reason": []
+    },
+    {
+      "stock_code": "000238",
+      "company_name": "深圳股票000238",
+      "reason": []
+    },
+    {
+      "stock_code": "000239",
+      "company_name": "深圳股票000239",
+      "reason": []
+    },
+    {
+      "stock_code": "000240",
+      "company_name": "深圳股票000240",
+      "reason": []
+    },
+    {
+      "stock_code": "000241",
+      "company_name": "深圳股票000241",
+      "reason": []
+    },
+    {
+      "stock_code": "000242",
+      "company_name": "深圳股票000242",
+      "reason": []
+    },
+    {
+      "stock_code": "000243",
+      "company_name": "深圳股票000243",
+      "reason": []
+    },
+    {
+      "stock_code": "000244",
+      "company_name": "深圳股票000244",
+      "reason": []
+    },
+    {
+      "stock_code": "000245",
+      "company_name": "深圳股票000245",
+      "reason": []
+    },
+    {
+      "stock_code": "000246",
+      "company_name": "深圳股票000246",
+      "reason": []
+    },
+    {
+      "stock_code": "000247",
+      "company_name": "深圳股票000247",
+      "reason": []
+    },
+    {
+      "stock_code": "000248",
+      "company_name": "深圳股票000248",
+      "reason": []
+    },
+    {
+      "stock_code": "000249",
+      "company_name": "深圳股票000249",
+      "reason": []
+    },
+    {
+      "stock_code": "000250",
+      "company_name": "深圳股票000250",
+      "reason": []
+    },
+    {
+      "stock_code": "000251",
+      "company_name": "深圳股票000251",
+      "reason": []
+    },
+    {
+      "stock_code": "000252",
+      "company_name": "深圳股票000252",
+      "reason": []
+    },
+    {
+      "stock_code": "000253",
+      "company_name": "深圳股票000253",
+      "reason": []
+    },
+    {
+      "stock_code": "000254",
+      "company_name": "深圳股票000254",
+      "reason": []
+    },
+    {
+      "stock_code": "000255",
+      "company_name": "深圳股票000255",
+      "reason": []
+    },
+    {
+      "stock_code": "000256",
+      "company_name": "深圳股票000256",
+      "reason": []
+    },
+    {
+      "stock_code": "000257",
+      "company_name": "深圳股票000257",
+      "reason": []
+    },
+    {
+      "stock_code": "000258",
+      "company_name": "深圳股票000258",
+      "reason": []
+    },
+    {
+      "stock_code": "000259",
+      "company_name": "深圳股票000259",
+      "reason": []
+    },
+    {
+      "stock_code": "000260",
+      "company_name": "深圳股票000260",
+      "reason": []
+    },
+    {
+      "stock_code": "000261",
+      "company_name": "深圳股票000261",
+      "reason": []
+    },
+    {
+      "stock_code": "000262",
+      "company_name": "深圳股票000262",
+      "reason": []
+    },
+    {
+      "stock_code": "000263",
+      "company_name": "深圳股票000263",
+      "reason": []
+    },
+    {
+      "stock_code": "000264",
+      "company_name": "深圳股票000264",
+      "reason": []
+    },
+    {
+      "stock_code": "000265",
+      "company_name": "深圳股票000265",
+      "reason": []
+    },
+    {
+      "stock_code": "000266",
+      "company_name": "深圳股票000266",
+      "reason": []
+    },
+    {
+      "stock_code": "000267",
+      "company_name": "深圳股票000267",
+      "reason": []
+    },
+    {
+      "stock_code": "000268",
+      "company_name": "深圳股票000268",
+      "reason": []
+    },
+    {
+      "stock_code": "000269",
+      "company_name": "深圳股票000269",
+      "reason": []
+    },
+    {
+      "stock_code": "000270",
+      "company_name": "深圳股票000270",
+      "reason": []
+    },
+    {
+      "stock_code": "000271",
+      "company_name": "深圳股票000271",
+      "reason": []
+    },
+    {
+      "stock_code": "000272",
+      "company_name": "深圳股票000272",
+      "reason": []
+    },
+    {
+      "stock_code": "000273",
+      "company_name": "深圳股票000273",
+      "reason": []
+    },
+    {
+      "stock_code": "000274",
+      "company_name": "深圳股票000274",
+      "reason": []
+    },
+    {
+      "stock_code": "000275",
+      "company_name": "深圳股票000275",
+      "reason": []
+    },
+    {
+      "stock_code": "000276",
+      "company_name": "深圳股票000276",
+      "reason": []
+    },
+    {
+      "stock_code": "000277",
+      "company_name": "深圳股票000277",
+      "reason": []
+    },
+    {
+      "stock_code": "000278",
+      "company_name": "深圳股票000278",
+      "reason": []
+    },
+    {
+      "stock_code": "000279",
+      "company_name": "深圳股票000279",
+      "reason": []
+    },
+    {
+      "stock_code": "000280",
+      "company_name": "深圳股票000280",
+      "reason": []
+    },
+    {
+      "stock_code": "000281",
+      "company_name": "深圳股票000281",
+      "reason": []
+    },
+    {
+      "stock_code": "000282",
+      "company_name": "深圳股票000282",
+      "reason": []
+    },
+    {
+      "stock_code": "000283",
+      "company_name": "深圳股票000283",
+      "reason": []
+    },
+    {
+      "stock_code": "000284",
+      "company_name": "深圳股票000284",
+      "reason": []
+    },
+    {
+      "stock_code": "000285",
+      "company_name": "深圳股票000285",
+      "reason": []
+    },
+    {
+      "stock_code": "000286",
+      "company_name": "深圳股票000286",
+      "reason": []
+    },
+    {
+      "stock_code": "000287",
+      "company_name": "深圳股票000287",
+      "reason": []
+    },
+    {
+      "stock_code": "000288",
+      "company_name": "深圳股票000288",
+      "reason": []
+    },
+    {
+      "stock_code": "000289",
+      "company_name": "深圳股票000289",
+      "reason": []
+    },
+    {
+      "stock_code": "000290",
+      "company_name": "深圳股票000290",
+      "reason": []
+    },
+    {
+      "stock_code": "000291",
+      "company_name": "深圳股票000291",
+      "reason": []
+    },
+    {
+      "stock_code": "000292",
+      "company_name": "深圳股票000292",
+      "reason": []
+    },
+    {
+      "stock_code": "000293",
+      "company_name": "深圳股票000293",
+      "reason": []
+    },
+    {
+      "stock_code": "000294",
+      "company_name": "深圳股票000294",
+      "reason": []
+    },
+    {
+      "stock_code": "000295",
+      "company_name": "深圳股票000295",
+      "reason": []
+    },
+    {
+      "stock_code": "000296",
+      "company_name": "深圳股票000296",
+      "reason": []
+    },
+    {
+      "stock_code": "000297",
+      "company_name": "深圳股票000297",
+      "reason": []
+    },
+    {
+      "stock_code": "000298",
+      "company_name": "深圳股票000298",
+      "reason": []
+    },
+    {
+      "stock_code": "000299",
+      "company_name": "深圳股票000299",
+      "reason": []
+    },
+    {
+      "stock_code": "000300",
+      "company_name": "深圳股票000300",
+      "reason": []
+    },
+    {
+      "stock_code": "000302",
+      "company_name": "深圳股票000302",
+      "reason": []
+    },
+    {
+      "stock_code": "000303",
+      "company_name": "深圳股票000303",
+      "reason": []
+    },
+    {
+      "stock_code": "000304",
+      "company_name": "深圳股票000304",
+      "reason": []
+    },
+    {
+      "stock_code": "000305",
+      "company_name": "深圳股票000305",
+      "reason": []
+    },
+    {
+      "stock_code": "000306",
+      "company_name": "深圳股票000306",
+      "reason": []
+    },
+    {
+      "stock_code": "000307",
+      "company_name": "深圳股票000307",
+      "reason": []
+    },
+    {
+      "stock_code": "000308",
+      "company_name": "深圳股票000308",
+      "reason": []
+    },
+    {
+      "stock_code": "000309",
+      "company_name": "深圳股票000309",
+      "reason": []
+    },
+    {
+      "stock_code": "000310",
+      "company_name": "深圳股票000310",
+      "reason": []
+    },
+    {
+      "stock_code": "000311",
+      "company_name": "深圳股票000311",
+      "reason": []
+    },
+    {
+      "stock_code": "000312",
+      "company_name": "深圳股票000312",
+      "reason": []
+    },
+    {
+      "stock_code": "000313",
+      "company_name": "深圳股票000313",
+      "reason": []
+    },
+    {
+      "stock_code": "000314",
+      "company_name": "深圳股票000314",
+      "reason": []
+    },
+    {
+      "stock_code": "000315",
+      "company_name": "深圳股票000315",
+      "reason": []
+    },
+    {
+      "stock_code": "000316",
+      "company_name": "深圳股票000316",
+      "reason": []
+    },
+    {
+      "stock_code": "000317",
+      "company_name": "深圳股票000317",
+      "reason": []
+    },
+    {
+      "stock_code": "000318",
+      "company_name": "深圳股票000318",
+      "reason": []
+    },
+    {
+      "stock_code": "000319",
+      "company_name": "深圳股票000319",
+      "reason": []
+    },
+    {
+      "stock_code": "000320",
+      "company_name": "深圳股票000320",
+      "reason": []
+    },
+    {
+      "stock_code": "000321",
+      "company_name": "深圳股票000321",
+      "reason": []
+    },
+    {
+      "stock_code": "000322",
+      "company_name": "深圳股票000322",
+      "reason": []
+    },
+    {
+      "stock_code": "000323",
+      "company_name": "深圳股票000323",
+      "reason": []
+    },
+    {
+      "stock_code": "000324",
+      "company_name": "深圳股票000324",
+      "reason": []
+    },
+    {
+      "stock_code": "000325",
+      "company_name": "深圳股票000325",
+      "reason": []
+    },
+    {
+      "stock_code": "000326",
+      "company_name": "深圳股票000326",
+      "reason": []
+    },
+    {
+      "stock_code": "000327",
+      "company_name": "深圳股票000327",
+      "reason": []
+    },
+    {
+      "stock_code": "000328",
+      "company_name": "深圳股票000328",
+      "reason": []
+    },
+    {
+      "stock_code": "000329",
+      "company_name": "深圳股票000329",
+      "reason": []
+    },
+    {
+      "stock_code": "000330",
+      "company_name": "深圳股票000330",
+      "reason": []
+    },
+    {
+      "stock_code": "000331",
+      "company_name": "深圳股票000331",
+      "reason": []
+    },
+    {
+      "stock_code": "000332",
+      "company_name": "深圳股票000332",
+      "reason": []
+    },
+    {
+      "stock_code": "000334",
+      "company_name": "深圳股票000334",
+      "reason": []
+    },
+    {
+      "stock_code": "000335",
+      "company_name": "深圳股票000335",
+      "reason": []
+    },
+    {
+      "stock_code": "000336",
+      "company_name": "深圳股票000336",
+      "reason": []
+    },
+    {
+      "stock_code": "000337",
+      "company_name": "深圳股票000337",
+      "reason": []
+    },
+    {
+      "stock_code": "000339",
+      "company_name": "深圳股票000339",
+      "reason": []
+    },
+    {
+      "stock_code": "000340",
+      "company_name": "深圳股票000340",
+      "reason": []
+    },
+    {
+      "stock_code": "000341",
+      "company_name": "深圳股票000341",
+      "reason": []
+    },
+    {
+      "stock_code": "000342",
+      "company_name": "深圳股票000342",
+      "reason": []
+    },
+    {
+      "stock_code": "000343",
+      "company_name": "深圳股票000343",
+      "reason": []
+    },
+    {
+      "stock_code": "000344",
+      "company_name": "深圳股票000344",
+      "reason": []
+    },
+    {
+      "stock_code": "000345",
+      "company_name": "深圳股票000345",
+      "reason": []
+    },
+    {
+      "stock_code": "000346",
+      "company_name": "深圳股票000346",
+      "reason": []
+    },
+    {
+      "stock_code": "000347",
+      "company_name": "深圳股票000347",
+      "reason": []
+    },
+    {
+      "stock_code": "000348",
+      "company_name": "深圳股票000348",
+      "reason": []
+    },
+    {
+      "stock_code": "000349",
+      "company_name": "深圳股票000349",
+      "reason": []
+    },
+    {
+      "stock_code": "000350",
+      "company_name": "深圳股票000350",
+      "reason": []
+    },
+    {
+      "stock_code": "000351",
+      "company_name": "深圳股票000351",
+      "reason": []
+    },
+    {
+      "stock_code": "000352",
+      "company_name": "深圳股票000352",
+      "reason": []
+    },
+    {
+      "stock_code": "000353",
+      "company_name": "深圳股票000353",
+      "reason": []
+    },
+    {
+      "stock_code": "000354",
+      "company_name": "深圳股票000354",
+      "reason": []
+    },
+    {
+      "stock_code": "000355",
+      "company_name": "深圳股票000355",
+      "reason": []
+    },
+    {
+      "stock_code": "000356",
+      "company_name": "深圳股票000356",
+      "reason": []
+    },
+    {
+      "stock_code": "000357",
+      "company_name": "深圳股票000357",
+      "reason": []
+    },
+    {
+      "stock_code": "000358",
+      "company_name": "深圳股票000358",
+      "reason": []
+    },
+    {
+      "stock_code": "000359",
+      "company_name": "深圳股票000359",
+      "reason": []
+    },
+    {
+      "stock_code": "000360",
+      "company_name": "深圳股票000360",
+      "reason": []
+    },
+    {
+      "stock_code": "000361",
+      "company_name": "深圳股票000361",
+      "reason": []
+    },
+    {
+      "stock_code": "000362",
+      "company_name": "深圳股票000362",
+      "reason": []
+    },
+    {
+      "stock_code": "000363",
+      "company_name": "深圳股票000363",
+      "reason": []
+    },
+    {
+      "stock_code": "000364",
+      "company_name": "深圳股票000364",
+      "reason": []
+    },
+    {
+      "stock_code": "000365",
+      "company_name": "深圳股票000365",
+      "reason": []
+    },
+    {
+      "stock_code": "000366",
+      "company_name": "深圳股票000366",
+      "reason": []
+    },
+    {
+      "stock_code": "000367",
+      "company_name": "深圳股票000367",
+      "reason": []
+    },
+    {
+      "stock_code": "000368",
+      "company_name": "深圳股票000368",
+      "reason": []
+    },
+    {
+      "stock_code": "000369",
+      "company_name": "深圳股票000369",
+      "reason": []
+    },
+    {
+      "stock_code": "000370",
+      "company_name": "深圳股票000370",
+      "reason": []
+    },
+    {
+      "stock_code": "000371",
+      "company_name": "深圳股票000371",
+      "reason": []
+    },
+    {
+      "stock_code": "000372",
+      "company_name": "深圳股票000372",
+      "reason": []
+    },
+    {
+      "stock_code": "000373",
+      "company_name": "深圳股票000373",
+      "reason": []
+    },
+    {
+      "stock_code": "000374",
+      "company_name": "深圳股票000374",
+      "reason": []
+    },
+    {
+      "stock_code": "000375",
+      "company_name": "深圳股票000375",
+      "reason": []
+    },
+    {
+      "stock_code": "000376",
+      "company_name": "深圳股票000376",
+      "reason": []
+    },
+    {
+      "stock_code": "000377",
+      "company_name": "深圳股票000377",
+      "reason": []
+    },
+    {
+      "stock_code": "000378",
+      "company_name": "深圳股票000378",
+      "reason": []
+    },
+    {
+      "stock_code": "000379",
+      "company_name": "深圳股票000379",
+      "reason": []
+    },
+    {
+      "stock_code": "000380",
+      "company_name": "深圳股票000380",
+      "reason": []
+    },
+    {
+      "stock_code": "000381",
+      "company_name": "深圳股票000381",
+      "reason": []
+    },
+    {
+      "stock_code": "000382",
+      "company_name": "深圳股票000382",
+      "reason": []
+    },
+    {
+      "stock_code": "000383",
+      "company_name": "深圳股票000383",
+      "reason": []
+    },
+    {
+      "stock_code": "000384",
+      "company_name": "深圳股票000384",
+      "reason": []
+    },
+    {
+      "stock_code": "000385",
+      "company_name": "深圳股票000385",
+      "reason": []
+    },
+    {
+      "stock_code": "000386",
+      "company_name": "深圳股票000386",
+      "reason": []
+    },
+    {
+      "stock_code": "000387",
+      "company_name": "深圳股票000387",
+      "reason": []
+    },
+    {
+      "stock_code": "000388",
+      "company_name": "深圳股票000388",
+      "reason": []
+    },
+    {
+      "stock_code": "000389",
+      "company_name": "深圳股票000389",
+      "reason": []
+    },
+    {
+      "stock_code": "000390",
+      "company_name": "深圳股票000390",
+      "reason": []
+    },
+    {
+      "stock_code": "000391",
+      "company_name": "深圳股票000391",
+      "reason": []
+    },
+    {
+      "stock_code": "000392",
+      "company_name": "深圳股票000392",
+      "reason": []
+    },
+    {
+      "stock_code": "000393",
+      "company_name": "深圳股票000393",
+      "reason": []
+    },
+    {
+      "stock_code": "000394",
+      "company_name": "深圳股票000394",
+      "reason": []
+    },
+    {
+      "stock_code": "000395",
+      "company_name": "深圳股票000395",
+      "reason": []
+    },
+    {
+      "stock_code": "000396",
+      "company_name": "深圳股票000396",
+      "reason": []
+    },
+    {
+      "stock_code": "000397",
+      "company_name": "深圳股票000397",
+      "reason": []
+    },
+    {
+      "stock_code": "000398",
+      "company_name": "深圳股票000398",
+      "reason": []
+    },
+    {
+      "stock_code": "000399",
+      "company_name": "深圳股票000399",
+      "reason": []
+    },
+    {
+      "stock_code": "000405",
+      "company_name": "深圳股票000405",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.071661, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.76113, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "000406",
+      "company_name": "深圳股票000406",
+      "reason": []
+    },
+    {
+      "stock_code": "000408",
+      "company_name": "深圳股票000408",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.104367, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.6521100000000001, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "000412",
+      "company_name": "深圳股票000412",
+      "reason": []
+    },
+    {
+      "stock_code": "000414",
+      "company_name": "深圳股票000414",
+      "reason": []
+    },
+    {
+      "stock_code": "000416",
+      "company_name": "深圳股票000416",
+      "reason": [
+        "{'type': 'industry_outlier', 'indicator': 'asset_liability_ratio', 'value': 0.029725, 'benchmark_range': '0.300 - 0.700', 'deviation': 0.9009166666666667, 'severity': 'high'}"
+      ]
+    },
+    {
+      "stock_code": "000418",
+      "company_name": "深圳股票000418",
+      "reason": []
+    },
+    {
+      "stock_code": "000424",
+      "company_name": "深圳股票000424",
+      "reason": []
+    },
+    {
+      "stock_code": "000427",
+      "company_name": "深圳股票000427",
+      "reason": []
+    },
+    {
+      "stock_code": "000431",
+      "company_name": "深圳股票000431",
+      "reason": []
+    },
+    {
+      "stock_code": "000432",
+      "company_name": "深圳股票000432",
+      "reason": []
+    },
+    {
+      "stock_code": "000433",
+      "company_name": "深圳股票000433",
+      "reason": []
+    },
+    {
+      "stock_code": "000434",
+      "company_name": "深圳股票000434",
+      "reason": []
+    },
+    {
+      "stock_code": "000435",
+      "company_name": "深圳股票000435",
+      "reason": []
+    },
+    {
+      "stock_code": "000436",
+      "company_name": "深圳股票000436",
+      "reason": []
+    },
+    {
+      "stock_code": "000437",
+      "company_name": "深圳股票000437",
+      "reason": []
+    },
+    {
+      "stock_code": "000438",
+      "company_name": "深圳股票000438",
+      "reason": []
+    },
+    {
+      "stock_code": "000439",
+      "company_name": "深圳股票000439",
+      "reason": []
+    },
+    {
+      "stock_code": "000440",
+      "company_name": "深圳股票000440",
+      "reason": []
+    },
+    {
+      "stock_code": "000441",
+      "company_name": "深圳股票000441",
+      "reason": []
+    },
+    {
+      "stock_code": "000442",
+      "company_name": "深圳股票000442",
+      "reason": []
+    },
+    {
+      "stock_code": "000443",
+      "company_name": "深圳股票000443",
+      "reason": []
+    },
+    {
+      "stock_code": "000444",
+      "company_name": "深圳股票000444",
+      "reason": []
+    },
+    {
+      "stock_code": "000445",
+      "company_name": "深圳股票000445",
+      "reason": []
+    },
+    {
+      "stock_code": "000446",
+      "company_name": "深圳股票000446",
+      "reason": []
+    },
+    {
+      "stock_code": "000447",
+      "company_name": "深圳股票000447",
+      "reason": []
+    },
+    {
+      "stock_code": "000448",
+      "company_name": "深圳股票000448",
+      "reason": []
+    },
+    {
+      "stock_code": "000449",
+      "company_name": "深圳股票000449",
+      "reason": []
+    },
+    {
+      "stock_code": "000450",
+      "company_name": "深圳股票000450",
+      "reason": []
+    },
+    {
+      "stock_code": "000451",
+      "company_name": "深圳股票000451",
+      "reason": []
+    },
+    {
+      "stock_code": "000452",
+      "company_name": "深圳股票000452",
+      "reason": []
+    },
+    {
+      "stock_code": "000453",
+      "company_name": "深圳股票000453",
+      "reason": []
+    },
+    {
+      "stock_code": "000454",
+      "company_name": "深圳股票000454",
+      "reason": []
+    },
+    {
+      "stock_code": "000455",
+      "company_name": "深圳股票000455",
+      "reason": []
+    },
+    {
+      "stock_code": "000456",
+      "company_name": "深圳股票000456",
+      "reason": []
+    },
+    {
+      "stock_code": "000457",
+      "company_name": "深圳股票000457",
+      "reason": []
+    },
+    {
+      "stock_code": "000458",
+      "company_name": "深圳股票000458",
+      "reason": []
+    }
+  ],
+  "collection_metadata": {
+    "collector_version": "1.0",
+    "target_format": "academic_research",
+    "quality_standards": "high"
+  }
+}

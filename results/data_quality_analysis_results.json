@@ -1,0 +1,286 @@
+{
+  "summary": {
+    "total_stocks": 10,
+    "total_indicators": 11,
+    "analysis_timestamp": "2025-10-14T23:27:11.819116",
+    "quality_distribution": {
+      "poor_default_values": 10,
+      "good_real_data": 1
+    }
+  },
+  "indicators": {
+    "Age企业年龄": {
+      "indicator": "Age企业年龄",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        10.0
+      ],
+      "mean": 10.0,
+      "std": 0.0,
+      "min": 10.0,
+      "max": 10.0,
+      "default_value": 10,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        1,
+        50
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "LnTI营业收入规模": {
+      "indicator": "LnTI营业收入规模",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        20.0
+      ],
+      "mean": 20.0,
+      "std": 0.0,
+      "min": 20.0,
+      "max": 20.0,
+      "default_value": 20.0,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        15,
+        30
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "LnTA资产规模": {
+      "indicator": "LnTA资产规模",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        22.0
+      ],
+      "mean": 22.0,
+      "std": 0.0,
+      "min": 22.0,
+      "max": 22.0,
+      "default_value": 22.0,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        18,
+        35
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "Lev资产负债率": {
+      "indicator": "Lev资产负债率",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.45
+      ],
+      "mean": 0.45,
+      "std": 0.0,
+      "min": 0.45,
+      "max": 0.45,
+      "default_value": 0.45,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        0.1,
+        0.9
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "Soe企业产权属性": {
+      "indicator": "Soe企业产权属性",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.0
+      ],
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "default_value": 0,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        0,
+        1
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "CashFlow自由现金流": {
+      "indicator": "CashFlow自由现金流",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.0
+      ],
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "default_value": 0,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        -1000,
+        10000
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "First第一大股东比例": {
+      "indicator": "First第一大股东比例",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.25
+      ],
+      "mean": 0.25,
+      "std": 0.0,
+      "min": 0.25,
+      "max": 0.25,
+      "default_value": 0.25,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        0.05,
+        0.8
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "Roa盈利能力": {
+      "indicator": "Roa盈利能力",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.06
+      ],
+      "mean": 0.06000000000000001,
+      "std": 1.4628472785736255e-17,
+      "min": 0.06,
+      "max": 0.06,
+      "default_value": 0.06,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "low_variation",
+      "reasonable_range": [
+        -0.2,
+        0.3
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "Growth成长性": {
+      "indicator": "Growth成长性",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.05
+      ],
+      "mean": 0.05,
+      "std": 0.0,
+      "min": 0.05,
+      "max": 0.05,
+      "default_value": 0.05,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        -0.5,
+        1.0
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "Indratio独立董事占比": {
+      "indicator": "Indratio独立董事占比",
+      "total_count": 10,
+      "unique_values": 1,
+      "unique_value_list": [
+        0.0
+      ],
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "default_value": 0.0,
+      "default_count": 10,
+      "default_ratio": 1.0,
+      "is_mostly_default": true,
+      "data_variability": "no_variation",
+      "reasonable_range": [
+        0.0,
+        0.6
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "poor_default_values"
+    },
+    "DigiInno数字技术创新": {
+      "indicator": "DigiInno数字技术创新",
+      "total_count": 10,
+      "unique_values": 10,
+      "unique_value_list": [
+        0.1416,
+        0.2037,
+        0.2271,
+        0.3166,
+        0.3344,
+        0.3629,
+        0.4285,
+        0.5482,
+        0.615,
+        0.7527
+      ],
+      "mean": 0.39307,
+      "std": 0.194579752572335,
+      "min": 0.1416,
+      "max": 0.7527,
+      "default_value": null,
+      "default_count": 0,
+      "default_ratio": 0.0,
+      "is_mostly_default": false,
+      "data_variability": "normal_variation",
+      "reasonable_range": [
+        0.0,
+        1.0
+      ],
+      "in_range_count": 10,
+      "in_range_ratio": 1.0,
+      "quality_assessment": "good_real_data"
+    }
+  }
+}

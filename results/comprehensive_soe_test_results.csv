@@ -1,0 +1,11 @@
+﻿company_name,shareholder,industry,expected,predicted,confidence,method,evidence,correct
+中国工商银行股份有限公司,中央汇金投资有限责任公司,银行业,1,1,0.95,comprehensive_high_confidence,明确国有关键词: 工商银行,True
+中国建设银行股份有限公司,中央汇金投资有限责任公司,银行业,1,1,0.95,comprehensive_high_confidence,明确国有关键词: 建设银行,True
+中国银行股份有限公司,中央汇金投资有限责任公司,银行业,1,1,0.95,comprehensive_high_confidence,明确国有关键词: 中国银行,True
+招商银行股份有限公司,招商局集团有限公司,银行业,1,1,0.95,comprehensive_high_confidence,特殊案例: 招商局集团（央企）控股,True
+平安银行股份有限公司,中国平安保险集团,银行业,0,0,0.95,comprehensive_high_confidence,特殊案例: 中国平安（民营）控股,True
+万科企业股份有限公司,深圳地铁集团,房地产,1,1,0.95,comprehensive_high_confidence,特殊案例: 深圳地铁集团（国有）控股,True
+中国石油天然气股份有限公司,中国石油天然气集团公司,石油化工,1,1,0.95,comprehensive_high_confidence,明确国有关键词: 中国石油,True
+中国石化股份有限公司,中国石油化工集团公司,石油化工,1,1,0.95,comprehensive_high_confidence,明确国有关键词: 中国石化,True
+五粮液股份有限公司,宜宾市国有资产经营有限公司,食品饮料,1,1,0.95,comprehensive_high_confidence,特殊案例: 宜宾市国资委控股,True
+腾讯控股有限公司,腾讯主要股东,互联网,0,0,0.95,comprehensive_high_confidence,明确民营关键词: 腾讯,True

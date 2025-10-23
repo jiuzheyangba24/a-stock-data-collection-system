@@ -1,0 +1,6 @@
+﻿股票代码,公司名称,最终评分,分类结果,置信度,成功方法数,主要证据
+000001,平安银行,0.7,state_owned,high,1,包含民营企业关键词: 平安
+000002,万科A,0.6,likely_state_owned,medium,1,
+600036,招商银行,0.7,state_owned,high,1,
+601398,工商银行,0.8481481481481481,state_owned,high,0,匹配major_banks关键词: 工商银行
+601857,中国石油,0.7588235294117646,state_owned,high,1,匹配central_enterprise关键词: 中国

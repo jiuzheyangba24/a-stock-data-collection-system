@@ -1,0 +1,177 @@
+{
+  "report_time": "2025-10-15 10:08:49",
+  "total_stocks": 10,
+  "total_indicators": 11,
+  "data_quality_summary": {
+    "默认值指标": 10,
+    "模拟数据指标": 1,
+    "真实数据指标": 0
+  },
+  "indicator_analysis": {
+    "Age企业年龄": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值10年",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "is_constant": true,
+      "default_value": 10
+    },
+    "LnTI营业收入规模": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值20.0",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "is_constant": true,
+      "default_value": 20.0
+    },
+    "LnTA资产规模": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值22.0",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0
+      ],
+      "is_constant": true,
+      "default_value": 22.0
+    },
+    "Lev资产负债率": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值0.45",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        0.45,
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ],
+      "is_constant": true,
+      "default_value": 0.45
+    },
+    "Soe企业产权属性": {
+      "type": "默认值",
+      "description": "所有股票均为0（民营），SOE分类功能失效",
+      "data_source": "SOE分类模块（失效）",
+      "unique_count": 1,
+      "sample_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "is_constant": true,
+      "default_value": 0
+    },
+    "CashFlow自由现金流": {
+      "type": "默认值",
+      "description": "所有股票均为0，财务数据获取失败",
+      "data_source": "BaoStock API（失效）",
+      "unique_count": 1,
+      "sample_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "is_constant": true,
+      "default_value": 0.0
+    },
+    "First第一大股东比例": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值0.25",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "is_constant": true,
+      "default_value": 0.25
+    },
+    "Roa盈利能力": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值0.06",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        0.06,
+        0.06,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "is_constant": true,
+      "default_value": 0.06
+    },
+    "Growth成长性": {
+      "type": "默认值",
+      "description": "所有股票均使用固定默认值0.05",
+      "data_source": "系统默认",
+      "unique_count": 1,
+      "sample_values": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "is_constant": true,
+      "default_value": 0.05
+    },
+    "Indratio独立董事占比": {
+      "type": "默认值",
+      "description": "所有股票均为0，董事会数据获取失败",
+      "data_source": "Sina财经API（失效）",
+      "unique_count": 1,
+      "sample_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "is_constant": true,
+      "default_value": 0.0
+    },
+    "DigiInno数字技术创新": {
+      "type": "模拟数据",
+      "description": "基于随机数生成的模拟数据，有变化但非真实",
+      "data_source": "随机数生成器",
+      "unique_count": 10,
+      "sample_values": [
+        0.5817,
+        0.4937,
+        0.2239,
+        0.1878,
+        0.6247
+      ],
+      "is_constant": false,
+      "default_value": null
+    }
+  }
+}

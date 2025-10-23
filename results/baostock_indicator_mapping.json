@@ -1,0 +1,108 @@
+{
+  "indicator_availability": {
+    "Age企业年龄": {
+      "available_stocks": 3,
+      "total_stocks": 3,
+      "availability_rate": 100.0,
+      "sources": [
+        "可通过ipoDate计算: 2021-03-03",
+        "可通过ipoDate计算: 2023-06-06",
+        "可通过ipoDate计算: 1991-04-03"
+      ]
+    },
+    "LnTA资产规模": {
+      "available_stocks": 2,
+      "total_stocks": 3,
+      "availability_rate": 66.66666666666666,
+      "sources": [
+        "可通过pbMRQ辅助计算: 平均PB=0.80",
+        "可通过pbMRQ辅助计算: 平均PB=4.91"
+      ]
+    },
+    "LnTI收入规模": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    },
+    "Lev资产负债率": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    },
+    "Soe企业产权属性": {
+      "available_stocks": 3,
+      "total_stocks": 3,
+      "availability_rate": 100.0,
+      "sources": [
+        "可能通过type判断: 1"
+      ]
+    },
+    "CashFlow自由现金流": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    },
+    "First第一大股东比例": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    },
+    "Roa盈利能力": {
+      "available_stocks": 3,
+      "total_stocks": 3,
+      "availability_rate": 100.0,
+      "sources": [
+        "可通过netProfit计算ROA: 127855730.730000",
+        "可通过netProfit计算ROA: 65564383.860000",
+        "可通过netProfit计算ROA: 45516000000.000000"
+      ]
+    },
+    "DigiInno数字技术创新": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    },
+    "Growth成长性": {
+      "available_stocks": 2,
+      "total_stocks": 3,
+      "availability_rate": 66.66666666666666,
+      "sources": [
+        "可通过peTTM计算: 平均PE=6.90",
+        "可通过peTTM计算: 平均PE=55.54"
+      ]
+    },
+    "Indratio独立董事占比": {
+      "available_stocks": 0,
+      "total_stocks": 3,
+      "availability_rate": 0.0,
+      "sources": []
+    }
+  },
+  "detailed_mappings": {
+    "sz.000001": {
+      "Age企业年龄": "可通过ipoDate计算: 1991-04-03",
+      "Soe企业产权属性": "可能通过type判断: 1",
+      "Roa盈利能力": "可通过netProfit计算ROA: 45516000000.000000",
+      "Growth成长性": "可通过peTTM计算: 平均PE=6.90",
+      "LnTA资产规模": "可通过pbMRQ辅助计算: 平均PB=0.80"
+    },
+    "sz.300950": {
+      "Age企业年龄": "可通过ipoDate计算: 2021-03-03",
+      "Soe企业产权属性": "可能通过type判断: 1",
+      "Roa盈利能力": "可通过netProfit计算ROA: 65564383.860000",
+      "Growth成长性": "可通过peTTM计算: 平均PE=55.54",
+      "LnTA资产规模": "可通过pbMRQ辅助计算: 平均PB=4.91"
+    },
+    "sz.301323": {
+      "Age企业年龄": "可通过ipoDate计算: 2023-06-06",
+      "Soe企业产权属性": "可能通过type判断: 1",
+      "Roa盈利能力": "可通过netProfit计算ROA: 127855730.730000"
+    }
+  },
+  "generation_time": "2025-10-14T21:39:19.300188"
+}

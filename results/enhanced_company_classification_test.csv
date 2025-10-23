@@ -1,0 +1,16 @@
+﻿company_name,clean_name,soe_classification,method,evidence,confidence,confidence_level
+中国工商银行股份有限公司,中国工商银行,1,exact_match,明确国有-major_banks: 工商银行,0.95,high
+中国建设银行股份有限公司,中国建设银行,1,exact_match,明确国有-major_banks: 建设银行,0.95,high
+中国石油天然气股份有限公司,中国石油天然气,1,exact_match,明确国有-central_enterprises: 中国石油,0.9,high
+中国石油化工股份有限公司,中国石油化工,1,exact_match,明确国有-central_enterprises: 中国石油,0.9,high
+国家电网有限公司,国家电网,1,exact_match,明确国有-central_enterprises: 国家电网,0.9,high
+万科企业股份有限公司,万科企业,1,exact_match,特殊案例-国有: 深圳地铁集团（国有）,0.9,high
+招商银行股份有限公司,招商银行,1,exact_match,特殊案例-国有: 招商局集团（央企）,0.9,high
+上海浦东发展银行股份有限公司,上海浦东发展银行,0,fuzzy_match,倾向民营 (无明显国有特征),0.3,low
+华夏银行股份有限公司,华夏银行,1,exact_match,特殊案例-国有: 首钢集团（国有）,0.9,high
+中国平安保险(集团)股份有限公司,中国平安保险(),0,exact_match,明确民营关键词: 平安,0.95,high
+腾讯控股有限公司,腾讯控股,0,exact_match,明确民营关键词: 腾讯,0.95,high
+阿里巴巴集团控股有限公司,阿里巴巴控股,0,exact_match,明确民营关键词: 阿里巴巴,0.95,high
+中国恒大集团,中国恒大,0,exact_match,明确民营关键词: 恒大,0.95,high
+中国民生银行股份有限公司,中国民生银行,0,exact_match,特殊案例-民营: 民营股东控制,0.9,high
+深圳市腾讯计算机系统有限公司,深圳市腾讯计算机系统,0,exact_match,明确民营关键词: 腾讯,0.95,high

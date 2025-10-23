@@ -1,0 +1,228 @@
+{
+  "analysis_date": "2025-10-14 22:54:02",
+  "summary": {
+    "total_indicators": 11,
+    "real_data_count": 1,
+    "calculated_data_count": 2,
+    "non_real_data_count": 8,
+    "real_data_percentage": 9.1,
+    "non_real_data_percentage": 72.7
+  },
+  "detailed_analysis": {
+    "Age企业年龄": {
+      "category": "real_data",
+      "values": [
+        34,
+        4,
+        2,
+        4,
+        5
+      ],
+      "unique_count": 4,
+      "source": "BaoStock ipoDate字段",
+      "type": "真实数据",
+      "description": "基于实际上市时间计算",
+      "reliability": "高"
+    },
+    "Growth成长性": {
+      "category": "calculated_data",
+      "values": [
+        0.03,
+        0.15,
+        0.05,
+        0.15,
+        0.08
+      ],
+      "unique_count": 4,
+      "source": "BaoStock PE数据计算",
+      "type": "基于真实数据计算",
+      "description": "基于PE估值进行成长性分层",
+      "reliability": "中高"
+    },
+    "LnTA资产规模": {
+      "category": "calculated_data",
+      "values": [
+        25.452337557808335,
+        23.64161222612126,
+        25.551579574248716,
+        22.49913579680516,
+        24.12990256781024
+      ],
+      "unique_count": 5,
+      "source": "BaoStock PB+ROA改进估算",
+      "type": "改进估算",
+      "description": "结合市场数据优化的估算方法",
+      "reliability": "中"
+    },
+    "Roa盈利能力": {
+      "category": "non_real_data",
+      "values": [
+        0.06,
+        0.06,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "由于财务数据获取失败，使用固定默认值0.06",
+      "reliability": "低",
+      "issue": "所有股票都是相同值，缺乏个股差异"
+    },
+    "LnTI收入规模": {
+      "category": "non_real_data",
+      "values": [
+        23.942141661814613,
+        23.942141661814613,
+        23.942141661814613,
+        23.942141661814613,
+        23.942141661814613
+      ],
+      "unique_count": 1,
+      "source": "市值估算",
+      "type": "非真实数据",
+      "description": "基于假设市值的50%作为收入估算",
+      "reliability": "低",
+      "issue": "所有股票使用相同估算逻辑"
+    },
+    "Lev资产负债率": {
+      "category": "non_real_data",
+      "values": [
+        0.45,
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ],
+      "unique_count": 1,
+      "source": "行业平均值",
+      "type": "非真实数据",
+      "description": "固定使用0.45作为行业平均负债率",
+      "reliability": "低",
+      "issue": "所有股票都是相同值"
+    },
+    "Soe企业产权属性": {
+      "category": "non_real_data",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "默认设为0（非国有），缺乏判断逻辑",
+      "reliability": "极低",
+      "issue": "所有股票都是0，无法区分国有/非国有"
+    },
+    "CashFlow自由现金流": {
+      "category": "non_real_data",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "设为0，暂无可靠数据源",
+      "reliability": "极低",
+      "issue": "所有股票都是0"
+    },
+    "First第一大股东比例": {
+      "category": "non_real_data",
+      "values": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "固定使用0.25作为默认值",
+      "reliability": "低",
+      "issue": "所有股票都是相同值"
+    },
+    "Indratio独立董事占比": {
+      "category": "non_real_data",
+      "values": [
+        0.33,
+        0.33,
+        0.33,
+        0.33,
+        0.33
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "网页抓取失败后使用0.33默认值",
+      "reliability": "低",
+      "issue": "所有股票都是相同值"
+    },
+    "DigiInno数字技术创新": {
+      "category": "non_real_data",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique_count": 1,
+      "source": "默认值",
+      "type": "非真实数据",
+      "description": "设为0，需要专门的创新数据",
+      "reliability": "极低",
+      "issue": "所有股票都是0"
+    }
+  },
+  "problem_indicators": [
+    {
+      "indicator": "Roa盈利能力",
+      "issue": "所有股票都是相同值，缺乏个股差异",
+      "reliability": "低"
+    },
+    {
+      "indicator": "LnTI收入规模",
+      "issue": "所有股票使用相同估算逻辑",
+      "reliability": "低"
+    },
+    {
+      "indicator": "Lev资产负债率",
+      "issue": "所有股票都是相同值",
+      "reliability": "低"
+    },
+    {
+      "indicator": "Soe企业产权属性",
+      "issue": "所有股票都是0，无法区分国有/非国有",
+      "reliability": "极低"
+    },
+    {
+      "indicator": "CashFlow自由现金流",
+      "issue": "所有股票都是0",
+      "reliability": "极低"
+    },
+    {
+      "indicator": "First第一大股东比例",
+      "issue": "所有股票都是相同值",
+      "reliability": "低"
+    },
+    {
+      "indicator": "Indratio独立董事占比",
+      "issue": "所有股票都是相同值",
+      "reliability": "低"
+    },
+    {
+      "indicator": "DigiInno数字技术创新",
+      "issue": "所有股票都是0",
+      "reliability": "极低"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Lev资产负债率": {
+    "total_count": 20,
+    "valid_count": "20",
+    "missing_count": "0",
+    "valid_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "data_quality_score": 1.0
+  },
+  "First第一大股东比例": {
+    "total_count": 20,
+    "valid_count": "20",
+    "missing_count": "0",
+    "valid_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "data_quality_score": 1.0
+  },
+  "Roa盈利能力": {
+    "total_count": 20,
+    "valid_count": "20",
+    "missing_count": "0",
+    "valid_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "data_quality_score": 1.0
+  },
+  "overall_quality_score": 1.0
+}

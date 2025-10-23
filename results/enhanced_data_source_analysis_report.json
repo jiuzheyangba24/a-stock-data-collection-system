@@ -1,0 +1,158 @@
+{
+  "analysis_time": "2025-10-14 22:57:49",
+  "total_records": 4,
+  "total_indicators": 11,
+  "data_source_analysis": {
+    "Age企业年龄": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 2,
+      "data_source_type": "BaoStock真实数据(IPO日期计算)",
+      "data_quality": "高",
+      "sample_values": [
+        31,
+        1,
+        1
+      ]
+    },
+    "LnTI收入规模": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 4,
+      "data_source_type": "估算数据",
+      "data_quality": "低",
+      "sample_values": [
+        25.915639184298204,
+        19.59479438293848,
+        20.382467772585183
+      ]
+    },
+    "LnTA资产规模": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 4,
+      "data_source_type": "BaoStock计算数据(资产负债表)",
+      "data_quality": "高",
+      "sample_values": [
+        26.42427409631801,
+        21.33869443135089,
+        22.0
+      ]
+    },
+    "Lev资产负债率": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 4,
+      "data_source_type": "BaoStock真实数据(资产负债表)",
+      "data_quality": "高",
+      "sample_values": [
+        0.918316,
+        0.305306,
+        0.114009
+      ]
+    },
+    "Soe企业产权属性": {
+      "non_zero_count": 0,
+      "non_zero_rate": 0.0,
+      "unique_values": 1,
+      "data_source_type": "默认值数据(全为0)",
+      "data_quality": "低",
+      "sample_values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "CashFlow自由现金流": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 4,
+      "data_source_type": "BaoStock真实数据(现金流量表)",
+      "data_quality": "高",
+      "sample_values": [
+        36412.8,
+        52.451507088,
+        102.284584584
+      ]
+    },
+    "First第一大股东比例": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 1,
+      "data_source_type": "默认值数据",
+      "data_quality": "低",
+      "sample_values": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "Roa盈利能力": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 4,
+      "data_source_type": "BaoStock真实数据(利润表ROE)",
+      "data_quality": "高",
+      "sample_values": [
+        0.1521414883223291,
+        0.0354315981510286,
+        0.0356649481361775
+      ]
+    },
+    "Growth成长性": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 2,
+      "data_source_type": "BaoStock计算数据(PE估值)",
+      "data_quality": "中",
+      "sample_values": [
+        0.05,
+        0.15,
+        0.05
+      ]
+    },
+    "Indratio独立董事占比": {
+      "non_zero_count": 4,
+      "non_zero_rate": 100.0,
+      "unique_values": 1,
+      "data_source_type": "固定默认值",
+      "data_quality": "低",
+      "sample_values": [
+        0.33,
+        0.33,
+        0.33
+      ]
+    },
+    "DigiInno数字技术创新": {
+      "non_zero_count": 3,
+      "non_zero_rate": 75.0,
+      "unique_values": 4,
+      "data_source_type": "估算数据",
+      "data_quality": "低",
+      "sample_values": [
+        0.0,
+        2.6390573296152584,
+        2.5649493574615367
+      ]
+    }
+  },
+  "summary": {
+    "baostock_real_data": [
+      "Age企业年龄",
+      "Lev资产负债率",
+      "CashFlow自由现金流",
+      "Roa盈利能力"
+    ],
+    "baostock_calculated_data": [
+      "LnTA资产规模",
+      "Growth成长性"
+    ],
+    "estimated_default_data": [
+      "LnTI收入规模",
+      "Soe企业产权属性",
+      "First第一大股东比例",
+      "Indratio独立董事占比",
+      "DigiInno数字技术创新"
+    ]
+  }
+}

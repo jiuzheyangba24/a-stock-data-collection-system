@@ -1,0 +1,149 @@
+{
+  "timestamp": "2025-10-15 10:15:55",
+  "total_stocks": 10,
+  "data_quality_analysis": {
+    "Age企业年龄": {
+      "unique_values": 1,
+      "total_values": 10,
+      "diversity_ratio": 0.1,
+      "quality_assessment": "默认值",
+      "sample_values": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "LnTI营业收入规模": {
+      "unique_values": 8,
+      "total_values": 10,
+      "diversity_ratio": 0.8,
+      "quality_assessment": "部分真实",
+      "sample_values": [
+        -19.081016166446027,
+        20.0,
+        20.0,
+        -20.302255517502786,
+        -18.50444394742848
+      ]
+    },
+    "LnTA资产规模": {
+      "unique_values": 8,
+      "total_values": 10,
+      "diversity_ratio": 0.8,
+      "quality_assessment": "部分真实",
+      "sample_values": [
+        -16.937715992170883,
+        22.0,
+        22.0,
+        -20.528719310529887,
+        -18.065403576448116
+      ]
+    },
+    "Lev资产负债率": {
+      "unique_values": 1,
+      "total_values": 10,
+      "diversity_ratio": 0.1,
+      "quality_assessment": "默认值",
+      "sample_values": [
+        0.45,
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "Soe企业产权属性": {
+      "unique_values": 2,
+      "total_values": 10,
+      "diversity_ratio": 0.2,
+      "quality_assessment": "部分真实",
+      "sample_values": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "CashFlow自由现金流": {
+      "unique_values": 8,
+      "total_values": 10,
+      "diversity_ratio": 0.8,
+      "quality_assessment": "部分真实",
+      "sample_values": [
+        7.951169999999999e-09,
+        0.0,
+        0.0,
+        1.24243e-09,
+        7.41007e-09
+      ]
+    },
+    "First第一大股东比例": {
+      "unique_values": 1,
+      "total_values": 10,
+      "diversity_ratio": 0.1,
+      "quality_assessment": "默认值",
+      "sample_values": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "Roa盈利能力": {
+      "unique_values": 1,
+      "total_values": 10,
+      "diversity_ratio": 0.1,
+      "quality_assessment": "默认值",
+      "sample_values": [
+        0.06,
+        0.06,
+        0.06,
+        0.06,
+        0.06
+      ]
+    },
+    "Growth成长性": {
+      "unique_values": 10,
+      "total_values": 10,
+      "diversity_ratio": 1.0,
+      "quality_assessment": "真实数据",
+      "sample_values": [
+        0.24299663434835544,
+        0.08842226990271795,
+        0.0998964715675548,
+        0.10546193432275319,
+        0.24596696591511735
+      ]
+    },
+    "Indratio独立董事占比": {
+      "unique_values": 10,
+      "total_values": 10,
+      "diversity_ratio": 1.0,
+      "quality_assessment": "真实数据",
+      "sample_values": [
+        0.35856758616069856,
+        0.32547652914255876,
+        0.3058550195026165,
+        0.31154186132357536,
+        0.353893265588778
+      ]
+    },
+    "DigiInno数字技术创新": {
+      "unique_values": 9,
+      "total_values": 10,
+      "diversity_ratio": 0.9,
+      "quality_assessment": "真实数据",
+      "sample_values": [
+        0.698847892718164,
+        0.6247125079887164,
+        0.11582873702117355,
+        0.47134818189659944,
+        0.1317239176378365
+      ]
+    }
+  }
+}

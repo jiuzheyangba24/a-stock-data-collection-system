@@ -1,0 +1,937 @@
+{
+  "best_apis": [
+    [
+      "push2_stock_info",
+      140
+    ],
+    [
+      "clist_basic",
+      50
+    ],
+    [
+      "push2_holder",
+      0
+    ],
+    [
+      "datacenter_holder",
+      0
+    ],
+    [
+      "f10_shareholder",
+      0
+    ],
+    [
+      "f10_company",
+      0
+    ]
+  ],
+  "recommendations": {
+    "primary_api": {
+      "name": "push2_stock_info",
+      "score": 140,
+      "reason": "综合评分最高"
+    },
+    "backup_apis": [
+      {
+        "name": "clist_basic",
+        "score": 50
+      }
+    ],
+    "api_combination": [],
+    "implementation_notes": [
+      "优先使用评分最高的API作为主要数据源",
+      "设置多个备用API以提高数据获取成功率",
+      "实施请求频率控制，避免被限制",
+      "对不同API的数据格式进行统一处理",
+      "建立数据质量评估机制"
+    ]
+  },
+  "detailed_results": [
+    {
+      "api_name": "push2_stock_info",
+      "stock_code": "000001",
+      "url": "http://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "0.000001",
+        "fields": "f43,f44,f45,f46,f47,f48,f49,f50,f51,f52,f57,f58,f116,f117,f162,f163,f164,f168,f169,f170,f184,f185"
+      },
+      "status_code": 200,
+      "response_length": 378,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 4,
+        "svr": 177617592,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "f43": 1157,
+          "f44": 1160,
+          "f45": 1136,
+          "f46": 1139,
+          "f47": 1843428,
+          "f48": 2124120304.48,
+          "f49": 1139048,
+          "f50": 173,
+          "f51": 1254,
+          "f52": 1026,
+          "f57": "000001",
+          "f58": "平安银行",
+          "f116": 224526473550.86002,
+          "f117": 224522799555.21,
+          "f162": 451,
+          "f163": 504,
+          "f164": 516,
+          "f168": 95,
+          "f169": 17,
+          "f170": 149,
+          "f184": -10.0438209822,
+          "f185": -3.898914177518
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": true,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "medium"
+      }
+    },
+    {
+      "api_name": "push2_holder",
+      "stock_code": "000001",
+      "url": "http://push2.eastmoney.com/api/qt/stock/holder",
+      "params": {
+        "secid": "0.000001"
+      },
+      "status_code": 404,
+      "response_length": 0,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "datacenter_holder",
+      "stock_code": "000001",
+      "success": false,
+      "error": "argument of type 'NoneType' is not iterable"
+    },
+    {
+      "api_name": "f10_shareholder",
+      "stock_code": "000001",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "2",
+        "code": "000001",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "f10_company",
+      "stock_code": "000001",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "4",
+        "code": "000001",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "clist_basic",
+      "stock_code": "000001",
+      "url": "http://80.push2.eastmoney.com/api/qt/clist/get",
+      "params": {
+        "pn": "1",
+        "pz": "1",
+        "po": "1",
+        "np": "1",
+        "ut": "bd1d9ddb04089700cf9c27f6f7426281",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f3",
+        "fs": "m:0 t:6,m:0 t:80,m:1 t:2,m:1 t:23",
+        "fields": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f12,f13,f14,f15,f16,f17,f18,f20,f21,f23,f24,f25,f22,f11,f62,f128,f136,f115,f152"
+      },
+      "status_code": 200,
+      "response_length": 461,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 6,
+        "svr": 181669449,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "total": 5476,
+          "diff": [
+            {
+              "f1": 2,
+              "f2": 40.57,
+              "f3": 19.99,
+              "f4": 6.76,
+              "f5": 184855,
+              "f6": 701653655.61,
+              "f7": 20.91,
+              "f8": 20.45,
+              "f9": 63.08,
+              "f10": 2.33,
+              "f11": 0.0,
+              "f12": "300950",
+              "f13": 0,
+              "f14": "德固特",
+              "f15": 40.57,
+              "f16": 33.5,
+              "f17": 33.79,
+              "f18": 33.81,
+              "f20": 6186113600,
+              "f21": 3666504622,
+              "f22": 0.0,
+              "f23": 8.12,
+              "f24": 51.83,
+              "f25": 154.36,
+              "f62": 167460697.0,
+              "f115": 79.89,
+              "f128": "-",
+              "f140": "-",
+              "f141": "-",
+              "f136": "-",
+              "f152": 2
+            }
+          ]
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": false,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "unknown"
+      }
+    },
+    {
+      "api_name": "push2_stock_info",
+      "stock_code": "000002",
+      "url": "http://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "0.000002",
+        "fields": "f43,f44,f45,f46,f47,f48,f49,f50,f51,f52,f57,f58,f116,f117,f162,f163,f164,f168,f169,f170,f184,f185"
+      },
+      "status_code": 200,
+      "response_length": 371,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 4,
+        "svr": 177617633,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "f43": 653,
+          "f44": 669,
+          "f45": 652,
+          "f46": 657,
+          "f47": 1913064,
+          "f48": 1262009197.84,
+          "f49": 807016,
+          "f50": 99,
+          "f51": 723,
+          "f52": 591,
+          "f57": "000002",
+          "f58": "万  科Ａ",
+          "f116": 77907532845.63,
+          "f117": 63448089577.37,
+          "f162": -326,
+          "f163": -157,
+          "f164": -151,
+          "f168": 197,
+          "f169": -4,
+          "f170": -61,
+          "f184": -26.2332146605,
+          "f185": -21.254241812165
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": true,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "medium"
+      }
+    },
+    {
+      "api_name": "push2_holder",
+      "stock_code": "000002",
+      "url": "http://push2.eastmoney.com/api/qt/stock/holder",
+      "params": {
+        "secid": "0.000002"
+      },
+      "status_code": 404,
+      "response_length": 0,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "datacenter_holder",
+      "stock_code": "000002",
+      "success": false,
+      "error": "argument of type 'NoneType' is not iterable"
+    },
+    {
+      "api_name": "f10_shareholder",
+      "stock_code": "000002",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "2",
+        "code": "000002",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "f10_company",
+      "stock_code": "000002",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "4",
+        "code": "000002",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "clist_basic",
+      "stock_code": "000002",
+      "url": "http://80.push2.eastmoney.com/api/qt/clist/get",
+      "params": {
+        "pn": "1",
+        "pz": "1",
+        "po": "1",
+        "np": "1",
+        "ut": "bd1d9ddb04089700cf9c27f6f7426281",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f3",
+        "fs": "m:0 t:6,m:0 t:80,m:1 t:2,m:1 t:23",
+        "fields": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f12,f13,f14,f15,f16,f17,f18,f20,f21,f23,f24,f25,f22,f11,f62,f128,f136,f115,f152"
+      },
+      "status_code": 200,
+      "response_length": 461,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 6,
+        "svr": 180606324,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "total": 5476,
+          "diff": [
+            {
+              "f1": 2,
+              "f2": 40.57,
+              "f3": 19.99,
+              "f4": 6.76,
+              "f5": 184855,
+              "f6": 701653655.61,
+              "f7": 20.91,
+              "f8": 20.45,
+              "f9": 63.08,
+              "f10": 2.33,
+              "f11": 0.0,
+              "f12": "300950",
+              "f13": 0,
+              "f14": "德固特",
+              "f15": 40.57,
+              "f16": 33.5,
+              "f17": 33.79,
+              "f18": 33.81,
+              "f20": 6186113600,
+              "f21": 3666504622,
+              "f22": 0.0,
+              "f23": 8.12,
+              "f24": 51.83,
+              "f25": 154.36,
+              "f62": 167460697.0,
+              "f115": 79.89,
+              "f128": "-",
+              "f140": "-",
+              "f141": "-",
+              "f136": "-",
+              "f152": 2
+            }
+          ]
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": false,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "unknown"
+      }
+    },
+    {
+      "api_name": "push2_stock_info",
+      "stock_code": "600036",
+      "url": "http://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "0.600036",
+        "fields": "f43,f44,f45,f46,f47,f48,f49,f50,f51,f52,f57,f58,f116,f117,f162,f163,f164,f168,f169,f170,f184,f185"
+      },
+      "status_code": 200,
+      "response_length": 73,
+      "success": true,
+      "data": {
+        "rc": 100,
+        "rt": 1,
+        "svr": 177617712,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": null
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": true,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "medium"
+      }
+    },
+    {
+      "api_name": "push2_holder",
+      "stock_code": "600036",
+      "url": "http://push2.eastmoney.com/api/qt/stock/holder",
+      "params": {
+        "secid": "0.600036"
+      },
+      "status_code": 404,
+      "response_length": 0,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "datacenter_holder",
+      "stock_code": "600036",
+      "success": false,
+      "error": "argument of type 'NoneType' is not iterable"
+    },
+    {
+      "api_name": "f10_shareholder",
+      "stock_code": "600036",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "2",
+        "code": "600036",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "f10_company",
+      "stock_code": "600036",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "4",
+        "code": "600036",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "clist_basic",
+      "stock_code": "600036",
+      "url": "http://80.push2.eastmoney.com/api/qt/clist/get",
+      "params": {
+        "pn": "1",
+        "pz": "1",
+        "po": "1",
+        "np": "1",
+        "ut": "bd1d9ddb04089700cf9c27f6f7426281",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f3",
+        "fs": "m:0 t:6,m:0 t:80,m:1 t:2,m:1 t:23",
+        "fields": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f12,f13,f14,f15,f16,f17,f18,f20,f21,f23,f24,f25,f22,f11,f62,f128,f136,f115,f152"
+      },
+      "status_code": 200,
+      "response_length": 461,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 6,
+        "svr": 180606320,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "total": 5476,
+          "diff": [
+            {
+              "f1": 2,
+              "f2": 40.57,
+              "f3": 19.99,
+              "f4": 6.76,
+              "f5": 184855,
+              "f6": 701653655.61,
+              "f7": 20.91,
+              "f8": 20.45,
+              "f9": 63.08,
+              "f10": 2.33,
+              "f11": 0.0,
+              "f12": "300950",
+              "f13": 0,
+              "f14": "德固特",
+              "f15": 40.57,
+              "f16": 33.5,
+              "f17": 33.79,
+              "f18": 33.81,
+              "f20": 6186113600,
+              "f21": 3666504622,
+              "f22": 0.0,
+              "f23": 8.12,
+              "f24": 51.83,
+              "f25": 154.36,
+              "f62": 167460697.0,
+              "f115": 79.89,
+              "f128": "-",
+              "f140": "-",
+              "f141": "-",
+              "f136": "-",
+              "f152": 2
+            }
+          ]
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": false,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "unknown"
+      }
+    },
+    {
+      "api_name": "push2_stock_info",
+      "stock_code": "600000",
+      "url": "http://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "0.600000",
+        "fields": "f43,f44,f45,f46,f47,f48,f49,f50,f51,f52,f57,f58,f116,f117,f162,f163,f164,f168,f169,f170,f184,f185"
+      },
+      "status_code": 200,
+      "response_length": 73,
+      "success": true,
+      "data": {
+        "rc": 100,
+        "rt": 1,
+        "svr": 177617606,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": null
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": true,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "medium"
+      }
+    },
+    {
+      "api_name": "push2_holder",
+      "stock_code": "600000",
+      "url": "http://push2.eastmoney.com/api/qt/stock/holder",
+      "params": {
+        "secid": "0.600000"
+      },
+      "status_code": 404,
+      "response_length": 0,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "datacenter_holder",
+      "stock_code": "600000",
+      "success": false,
+      "error": "argument of type 'NoneType' is not iterable"
+    },
+    {
+      "api_name": "f10_shareholder",
+      "stock_code": "600000",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "2",
+        "code": "600000",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "f10_company",
+      "stock_code": "600000",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "4",
+        "code": "600000",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "clist_basic",
+      "stock_code": "600000",
+      "url": "http://80.push2.eastmoney.com/api/qt/clist/get",
+      "params": {
+        "pn": "1",
+        "pz": "1",
+        "po": "1",
+        "np": "1",
+        "ut": "bd1d9ddb04089700cf9c27f6f7426281",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f3",
+        "fs": "m:0 t:6,m:0 t:80,m:1 t:2,m:1 t:23",
+        "fields": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f12,f13,f14,f15,f16,f17,f18,f20,f21,f23,f24,f25,f22,f11,f62,f128,f136,f115,f152"
+      },
+      "status_code": 200,
+      "response_length": 461,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 6,
+        "svr": 180606386,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "total": 5476,
+          "diff": [
+            {
+              "f1": 2,
+              "f2": 40.57,
+              "f3": 19.99,
+              "f4": 6.76,
+              "f5": 184855,
+              "f6": 701653655.61,
+              "f7": 20.91,
+              "f8": 20.45,
+              "f9": 63.08,
+              "f10": 2.33,
+              "f11": 0.0,
+              "f12": "300950",
+              "f13": 0,
+              "f14": "德固特",
+              "f15": 40.57,
+              "f16": 33.5,
+              "f17": 33.79,
+              "f18": 33.81,
+              "f20": 6186113600,
+              "f21": 3666504622,
+              "f22": 0.0,
+              "f23": 8.12,
+              "f24": 51.83,
+              "f25": 154.36,
+              "f62": 167460697.0,
+              "f115": 79.89,
+              "f128": "-",
+              "f140": "-",
+              "f141": "-",
+              "f136": "-",
+              "f152": 2
+            }
+          ]
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": false,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "unknown"
+      }
+    },
+    {
+      "api_name": "push2_stock_info",
+      "stock_code": "601398",
+      "url": "http://push2.eastmoney.com/api/qt/stock/get",
+      "params": {
+        "secid": "0.601398",
+        "fields": "f43,f44,f45,f46,f47,f48,f49,f50,f51,f52,f57,f58,f116,f117,f162,f163,f164,f168,f169,f170,f184,f185"
+      },
+      "status_code": 200,
+      "response_length": 73,
+      "success": true,
+      "data": {
+        "rc": 100,
+        "rt": 1,
+        "svr": 177617627,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": null
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": true,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "medium"
+      }
+    },
+    {
+      "api_name": "push2_holder",
+      "stock_code": "601398",
+      "url": "http://push2.eastmoney.com/api/qt/stock/holder",
+      "params": {
+        "secid": "0.601398"
+      },
+      "status_code": 404,
+      "response_length": 0,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "datacenter_holder",
+      "stock_code": "601398",
+      "success": false,
+      "error": "argument of type 'NoneType' is not iterable"
+    },
+    {
+      "api_name": "f10_shareholder",
+      "stock_code": "601398",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "2",
+        "code": "601398",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "f10_company",
+      "stock_code": "601398",
+      "url": "http://f10.eastmoney.com/api/qt/sstock/get",
+      "params": {
+        "stype": "4",
+        "code": "601398",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b"
+      },
+      "status_code": 404,
+      "response_length": 1163,
+      "success": false,
+      "data": null,
+      "error": "HTTP状态码: 404"
+    },
+    {
+      "api_name": "clist_basic",
+      "stock_code": "601398",
+      "url": "http://80.push2.eastmoney.com/api/qt/clist/get",
+      "params": {
+        "pn": "1",
+        "pz": "1",
+        "po": "1",
+        "np": "1",
+        "ut": "bd1d9ddb04089700cf9c27f6f7426281",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f3",
+        "fs": "m:0 t:6,m:0 t:80,m:1 t:2,m:1 t:23",
+        "fields": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f12,f13,f14,f15,f16,f17,f18,f20,f21,f23,f24,f25,f22,f11,f62,f128,f136,f115,f152"
+      },
+      "status_code": 200,
+      "response_length": 461,
+      "success": true,
+      "data": {
+        "rc": 0,
+        "rt": 6,
+        "svr": 181735165,
+        "lt": 1,
+        "full": 1,
+        "dlmkts": "",
+        "data": {
+          "total": 5476,
+          "diff": [
+            {
+              "f1": 2,
+              "f2": 40.57,
+              "f3": 19.99,
+              "f4": 6.76,
+              "f5": 184855,
+              "f6": 701653655.61,
+              "f7": 20.91,
+              "f8": 20.45,
+              "f9": 63.08,
+              "f10": 2.33,
+              "f11": 0.0,
+              "f12": "300950",
+              "f13": 0,
+              "f14": "德固特",
+              "f15": 40.57,
+              "f16": 33.5,
+              "f17": 33.79,
+              "f18": 33.81,
+              "f20": 6186113600,
+              "f21": 3666504622,
+              "f22": 0.0,
+              "f23": 8.12,
+              "f24": 51.83,
+              "f25": 154.36,
+              "f62": 167460697.0,
+              "f115": 79.89,
+              "f128": "-",
+              "f140": "-",
+              "f141": "-",
+              "f136": "-",
+              "f152": 2
+            }
+          ]
+        }
+      },
+      "error": null,
+      "data_analysis": {
+        "has_shareholder_info": false,
+        "has_company_info": false,
+        "data_keys": [
+          "rc",
+          "rt",
+          "svr",
+          "lt",
+          "full",
+          "dlmkts",
+          "data"
+        ],
+        "data_type": "dict",
+        "estimated_quality": "unknown"
+      }
+    }
+  ]
+}

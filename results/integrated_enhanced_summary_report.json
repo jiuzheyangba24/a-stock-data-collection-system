@@ -1,0 +1,39 @@
+{
+  "processing_summary": {
+    "total_stocks_attempted": 10,
+    "successful_collections": 10,
+    "failed_collections": 0,
+    "success_rate": 1.0,
+    "processing_time": "0:01:11"
+  },
+  "quality_statistics": {
+    "quality_distribution": {
+      "A": 5,
+      "B": 4,
+      "C": 0,
+      "D": 1,
+      "F": 0
+    },
+    "high_quality_ratio": 0.9,
+    "average_scores": {
+      "cross_validation": 0.4749999999999999,
+      "validation": 0.8856591869047618,
+      "overall_quality": 0.5781977560714286
+    }
+  },
+  "data_source_statistics": {
+    "source_usage": {
+      "baostock": 10,
+      "eastmoney": 0,
+      "sina": 0,
+      "tencent": 0
+    },
+    "multi_source_ratio": 0.0,
+    "average_sources_per_stock": 1.0
+  },
+  "validation_statistics": {
+    "validation_passed_count": 0,
+    "validation_pass_rate": 0.0
+  },
+  "recommendations": []
+}
